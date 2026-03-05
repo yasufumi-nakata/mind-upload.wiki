@@ -158,6 +158,11 @@ wiki は噛み砕いて説明しますが、分かりやすさのために未解
 <td><a href="https://mind-upload.com/eeg_101.html">EEG入門</a> / <a href="https://mind-upload.com/datasets.html">データ&ベンチ</a> / <a href="https://mind-upload.com/hands_on.html">ハンズオン</a> / <a href="https://mind-upload.com/verification.html">検証基盤</a></td>
 </tr>
 <tr>
+<td><strong>25トピックを EEG 公開データと助成テーマへ落としたい</strong></td>
+<td><a href="https://github.com/yasufumi-nakata/mind-upload/wiki/mind-upload-eeg-data-fund-map">EEG-DATA × 助成マップ</a></td>
+<td><a href="https://mind-upload.com/tech_roadmap.html">技術ロードマップ</a> / <a href="https://mind-upload.com/datasets.html">データ&ベンチ</a> / <a href="https://mind-upload.com/collaborations.html">協業候補</a></td>
+</tr>
+<tr>
 <td><strong>Verificationのあとに次の1ページを決めたい</strong></td>
 <td><a href="https://github.com/yasufumi-nakata/mind-upload/wiki/verification-next-routes">Verificationのあとに進む4つの道</a></td>
 <td><a href="https://mind-upload.com/verification.html">検証基盤</a> / <a href="https://mind-upload.com/hands_on.html">ハンズオン</a> / <a href="https://mind-upload.com/tech_roadmap.html">技術ロードマップ</a> / <a href="https://mind-upload.com/wbe_101.html">WBE入門</a></td>

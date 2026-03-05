@@ -32,6 +32,9 @@
 - [Wiki：新しい情報の置き場所を決める基本](https://github.com/yasufumi-nakata/mind-upload/wiki/content-placement-basics)
 - [Wiki：読んだ内容を変更へつなぐ流れ](https://github.com/yasufumi-nakata/mind-upload/wiki/reading-to-change-workflow)
 
+## 助成・連携
+- [Wiki：EEG-DATA × 助成マップ](https://github.com/yasufumi-nakata/mind-upload/wiki/mind-upload-eeg-data-fund-map)
+
 ## その他
 - [Wiki：Decode と Emulate](https://github.com/yasufumi-nakata/mind-upload/wiki/decode-vs-emulate)
 - [Wiki：EEGからL0までの一本道](https://github.com/yasufumi-nakata/mind-upload/wiki/eeg-to-l0-route)
