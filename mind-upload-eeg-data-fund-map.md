@@ -5574,3 +5574,72 @@
 
 - 共同研究先タイプ別の保留解除後初回連絡テンプレは `MindUpload-EEGDATA-FundMap-collab-hold-release-first-contact.csv` を使う
 - 列は `counterpart_type`, `contact_focus`, `opening_line`, `share_asset`, `ask_line`, `next_gate`, `note_line`, `avoid_point`
+
+## 191. 25トピック別の再挑戦後更新停止メモ
+
+### 191.1 使い方
+
+- `update_stop_focus` は topic ごとに何をもって更新停止してよいかを見る観点として使う
+- `stop_trigger` は 更新停止へ進めてよい条件として使う
+- `keep_update_trigger` は まだ更新を続ける条件として使う
+- `do_not_stop` は 停止しない方がよい条件として使う
+- `frozen_asset` は 停止時に固定する最小成果物として使う
+- `note_line` は 内部メモや README の一文として使う
+
+### 191.2 再挑戦後更新停止メモで守ること
+
+- 更新停止は `もう十分やった` ではなく `再利用が止まった` で切る
+- frozen asset は 1枚か1表か1ページに絞る
+- keep update がある間は 更新理由を一文で残す
+- 高い理論主張に読まれやすい topic は do_not_stop より早く凍結を選ぶ
+
+### 191.3 詳細版を引く場所
+
+- 25トピック別の再挑戦後更新停止メモは `MindUpload-EEGDATA-FundMap-topic-retry-update-stop.csv` を使う
+- 列は `phase`, `topic`, `update_stop_focus`, `stop_trigger`, `keep_update_trigger`, `do_not_stop`, `frozen_asset`, `note_line`, `avoid_point`
+
+## 192. 制度タイプ別の最終報告後凍結資産メモ
+
+### 192.1 使い方
+
+- `freeze_focus` は 制度タイプごとに何を凍結資産として残すかの観点として使う
+- `frozen_unit` は 凍結して残す最小単位として使う
+- `freeze_trigger` は 凍結へ進めてよい条件として使う
+- `keep_live_trigger` は まだ live のまま更新した方がよい条件として使う
+- `do_not_freeze` は 凍結しない方がよい条件として使う
+- `note_line` は README や内部運用メモの一文として使う
+
+### 192.2 最終報告後凍結資産メモで守ること
+
+- 凍結資産は `全部保存` ではなく `後から参照される最小単位` にする
+- frozen unit は URL1本か図1枚か表1枚まで削る
+- keep live がある間は 凍結と live を混ぜない
+- do_not_freeze 条件がある時は 中途半端な固定版を作らない
+
+### 192.3 詳細版を引く場所
+
+- 制度タイプ別の最終報告後凍結資産メモは `MindUpload-EEGDATA-FundMap-publication-final-frozen-assets.csv` を使う
+- 列は `support_type`, `freeze_focus`, `frozen_unit`, `freeze_trigger`, `keep_live_trigger`, `do_not_freeze`, `note_line`, `avoid_point`
+
+## 193. 共同研究先タイプ別の保留解除後2通目返信テンプレ
+
+### 193.1 使い方
+
+- `reply_focus` は 2通目で何を固定するかの論点として使う
+- `opening_line` は 返信冒頭の一文として使う
+- `share_asset` は 追加で添える最小成果物として使う
+- `confirm_line` は 相手に確認する最小論点として使う
+- `next_gate` は 2通目の後に進める条件として使う
+- `note_line` は 送信前チェックや内部メモの一文として使う
+
+### 193.2 保留解除後2通目返信テンプレで守ること
+
+- 2通目は `関係を温める文` ではなく `1論点を固定する文` にする
+- share asset は 初回より増やしても 1枚か1点までに抑える
+- confirm line は yes/no か短文で返せる形にする
+- next gate が曖昧なら 2通目を送らない
+
+### 193.3 詳細版を引く場所
+
+- 共同研究先タイプ別の保留解除後2通目返信テンプレは `MindUpload-EEGDATA-FundMap-collab-hold-release-second-contact.csv` を使う
+- 列は `counterpart_type`, `reply_focus`, `opening_line`, `share_asset`, `confirm_line`, `next_gate`, `note_line`, `avoid_point`
