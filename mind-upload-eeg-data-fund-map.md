@@ -5643,3 +5643,72 @@
 
 - 共同研究先タイプ別の保留解除後2通目返信テンプレは `MindUpload-EEGDATA-FundMap-collab-hold-release-second-contact.csv` を使う
 - 列は `counterpart_type`, `reply_focus`, `opening_line`, `share_asset`, `confirm_line`, `next_gate`, `note_line`, `avoid_point`
+
+## 194. 25トピック別の再挑戦後凍結資産メモ
+
+### 194.1 使い方
+
+- `freeze_focus` は topic ごとに何を凍結資産として残すかの観点として使う
+- `frozen_unit` は 凍結して残す最小単位として使う
+- `freeze_trigger` は 凍結へ進めてよい条件として使う
+- `keep_live_trigger` は まだ live のまま更新した方がよい条件として使う
+- `do_not_freeze` は 凍結しない方がよい条件として使う
+- `note_line` は handoff や README の一文として使う
+
+### 194.2 再挑戦後凍結資産メモで守ること
+
+- 凍結資産は `全部保存` ではなく `後から参照される最小単位` にする
+- frozen unit は URL1本か図1枚か表1枚まで削る
+- keep live がある間は 凍結版と live 版を混ぜない
+- 高い理論主張へ誤読されやすい topic は 凍結しても注記を強める
+
+### 194.3 詳細版を引く場所
+
+- 25トピック別の再挑戦後凍結資産メモは `MindUpload-EEGDATA-FundMap-topic-retry-frozen-assets.csv` を使う
+- 列は `phase`, `topic`, `freeze_focus`, `frozen_unit`, `freeze_trigger`, `keep_live_trigger`, `do_not_freeze`, `note_line`, `avoid_point`
+
+## 195. 制度タイプ別の最終報告後再配布停止条件
+
+### 195.1 使い方
+
+- `redistribution_stop_focus` は 何をもって再配布を止めてよいかを見る観点として使う
+- `stop_trigger` は 再配布停止へ進めてよい条件として使う
+- `keep_sharing_trigger` は まだ共有を続ける条件として使う
+- `do_not_stop` は 停止しない方がよい条件として使う
+- `final_shared_asset` は 停止時に最後に残す最小共有物として使う
+- `note_line` は README や内部メモの一文として使う
+
+### 195.2 最終報告後再配布停止条件で守ること
+
+- 再配布停止は `出回ったから終わり` ではなく `再利用が止まったから終わり` で切る
+- final shared asset は 1枚か1本の URL に絞る
+- keep sharing が立つ間は 配布理由を短く残す
+- do_not_stop 条件がある時は 見かけの整理のために止めない
+
+### 195.3 詳細版を引く場所
+
+- 制度タイプ別の最終報告後再配布停止条件は `MindUpload-EEGDATA-FundMap-publication-final-redistribution-stop.csv` を使う
+- 列は `support_type`, `redistribution_stop_focus`, `stop_trigger`, `keep_sharing_trigger`, `do_not_stop`, `final_shared_asset`, `note_line`, `avoid_point`
+
+## 196. 共同研究先タイプ別の保留解除後3通目返信テンプレ
+
+### 196.1 使い方
+
+- `reply_focus` は 3通目で何を最終固定するかの論点として使う
+- `opening_line` は 返信冒頭の一文として使う
+- `share_asset` は 最後に添える最小成果物として使う
+- `confirm_line` は 相手に確認する最終論点として使う
+- `decision_gate` は この連絡の後に進退を決める条件として使う
+- `note_line` は 送信前チェックや内部メモの一文として使う
+
+### 196.2 保留解除後3通目返信テンプレで守ること
+
+- 3通目は `関係維持の雑談` ではなく `継続 / hold / close を決める文` にする
+- share asset は 追加しても 1枚か1点までに抑える
+- confirm line は 最終判断に必要な 1 論点だけに削る
+- decision gate が曖昧なら 3通目を送らない
+
+### 196.3 詳細版を引く場所
+
+- 共同研究先タイプ別の保留解除後3通目返信テンプレは `MindUpload-EEGDATA-FundMap-collab-hold-release-third-contact.csv` を使う
+- 列は `counterpart_type`, `reply_focus`, `opening_line`, `share_asset`, `confirm_line`, `decision_gate`, `note_line`, `avoid_point`
