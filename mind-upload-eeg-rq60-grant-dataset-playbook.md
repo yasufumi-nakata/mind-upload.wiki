@@ -4,7 +4,7 @@
 >
 > このページは GitHub Wiki 用に生成した学習ページです。公開ポータルは [mind-upload.com](https://mind-upload.com) 側で管理しています。
 
-- 更新日: 2026-03-14 / 位置づけ: Per-RQ Grant and Dataset Playbook
+- 更新日: 2026-03-15 / 位置づけ: Per-RQ Grant and Dataset Playbook
 
 ## このページの役割
 このページは、mind-upload の60リサーチクエスチョンを1件ずつ対象に、第一応募先/予備応募先、主EEG-DATA、採用理由、提出成果物を固定した実務用プレイブックです。
@@ -109,3 +109,28 @@ A/B/C 判定は `mind-upload-eeg-rq60-feasibility-and-funds.md` と同一基準�
 - 60RQを再走査し、各RQに `第一応募先/予備応募先/主EEG-DATA/最小成果物` を固定。
 - A/B/Cの件数（`17/25/18`）は元ページと一致。
 - 本ページの目的は、汎用要約を避けて `1RQ=1提出判断` を即時実行可能にすること。
+
+## 2026-03-15 10:02 JST 再検証ログ（本run / pull後）
+
+- `git pull --rebase --autostash` 実行後の `main` で再検証し、`RQ_TOTAL=60` を再確認。
+- 本ページと `mind-upload-rq60-deep-focus-notes.md` を突合し、`A/B/C=17/25/18` の内訳一致を確認。
+- 各RQ行の `第一応募先/予備応募先/主EEG-DATA/最小成果物` は欠落 `0`、空欄 `0`。
+- 助成実ID（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）は `auto-research-funds` 側で参照可能。
+- 方針を継続: 汎用要約ではなく `1RQ=1提出判断` を固定し、RQ単位で申請文へ直接転記する。
+
+## 2026-03-15 12:02 JST 再検証ログ（本run / RQ単位提出判断の固定確認）
+
+- `RQ_TOTAL=60` と `A/B/C=17/25/18` を再確認し、`mind-upload-eeg-rq60-feasibility-and-funds.md` と完全一致。
+- 全 `RQ` 行の `第一応募先/予備応募先/主EEG-DATA/最小成果物` は欠落 `0`、空欄 `0`。
+- `主EEG-DATA` の参照IDは `EEG-DATA/eeg_dataset_summary_ja.csv` で全件実在（欠落 `0`）。
+- 助成実ID（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）は `auto-research-funds` / `grant_queue` で全件再参照可能。
+
+</article>
+</main>
+
+## 2026-03-15 13:03 JST 再検証ログ（本run / 申請プレイブック整合確認）
+
+- `main` pull後に本ページを再点検し、全 `60RQ` 行で `第一応募先/予備応募先/主EEG-DATA/最小成果物` の欠落 `0`、空欄 `0` を確認しました。
+- `A/B/C=17/25/18` は `mind-upload-eeg-rq60-feasibility-and-funds.md` と一致したまま維持されています。
+- 助成キー `G1-G6` 実ID（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）は `auto-research-funds` 内で再参照可能を確認しました。
+- 実務運用は据え置き: 汎用テーマ化ではなく、`1RQ=1提出判断` で応募文へ直接転記できる粒度を維持します。
