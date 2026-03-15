@@ -140,3 +140,35 @@ A/B/C 判定は `mind-upload-eeg-rq60-feasibility-and-funds.md` と同一基準�
 - `main` pull後に `RQ=60` 行を再照合し、`第一応募先/予備応募先/主EEG-DATA/最小成果物` の欠落 `0` を確認。
 - 判定内訳 `A/B/C=17/25/18` は `mind-upload-eeg-rq60-feasibility-and-funds.md` と一致したまま維持。
 - 本ページの運用を継続: `1RQ=1提出判断` を固定し、汎用要約ではなくRQ単位で申請文へ転記する。
+
+## 2026-03-15 19:02 JST 再検証ログ（本run / 提出固定表の監査）
+
+- `RQ_TOTAL=60`、`A/B/C=17/25/18` を再確認し、`mind-upload-eeg-rq60-feasibility-and-funds.md` と整合。
+- 全 `RQ` 行で `第一応募先/予備応募先/主EEG-DATA/最小成果物` の欠落 `0`、空欄 `0` を確認。
+- `主EEG-DATA` で参照するIDは `EEG-DATA/eeg_dataset_summary_ja.csv` で全件実在（欠落 `0`）。
+- 助成実IDは `G1-G2=grant_queue` と `G3-G6=auto-research-funds` の分離参照を維持。
+- 方針を維持: 汎用テーマ化ではなく `1RQ=1提出判断` で申請文へ直接転記する。
+
+## 2026-03-15 20:04 JST 再検証ログ（本run / 申請プレイブック整合）
+
+- `RQ_TOTAL=60` と `A/B/C=17/25/18` を再確認し、`mind-upload-eeg-rq60-feasibility-and-funds.md` と整合しました。
+- 全 `RQ` 行で `第一応募先/予備応募先/主EEG-DATA/最小成果物` の欠落 `0`、空欄 `0` を確認しました。
+- `主EEG-DATA` で参照するIDは `EEG-DATA/eeg_dataset_summary_ja.csv` で全件実在（欠落 `0`）を確認しました。
+- 助成キー `G1-G6` の実IDは `G1-G2=grant_queue`、`G3-G6=auto-research-funds` の系統で再参照可能です。
+- 実務方針は据え置きです。`1RQ=1提出判断` を固定し、申請文へ直接転記できる粒度を維持します。
+
+## 2026-03-15 21:02 JST 再検証ログ（本run / 独立監査反映）
+
+- `RQ_TOTAL=60`、`A/B/C=17/25/18` を再確認し、3ページ（`feasibility`/`playbook`/`deep-focus`）間で整合を確認。
+- 参照EEGデータID `24件`（`6, 11, 13, 16, 19, 29, 39, 49, 56, 65, 509, 676, 696, 719, 735, 783, 842, 859, 1011, 1839, 1972, 2412, 3419, 4878`）は `EEG-DATA/eeg_dataset_summary_ja.csv` で全件実在（欠落 `0`）。
+- 助成実ID `G1-G6`（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）は `grant_queue` と `auto-research-funds` で全件参照可能。
+- 独立監査結果として、`feasibility` ページの `ID -> データセット名` 表は現行CSVの再採番と固定一致しない点を確認。運用上は既存方針どおり `D1-D16 + DOI` 正本参照を優先する。
+- 方針を継続: 汎用俯瞰ではなく `1RQ=1検証命題=1応募テーマ=1主データ` の深掘り運用を維持。
+
+## 2026-03-16 00:02 JST 再検証ログ（本run / 申請プレイブック更新）
+
+- `RQ_TOTAL=60`、`A/B/C=17/25/18` を再確認し、`mind-upload-eeg-rq60-feasibility-and-funds.md` と整合しました。
+- 全 `RQ` 行で `第一応募先/予備応募先/主EEG-DATA/最小成果物` の欠落 `0`、空欄 `0` を確認しました。
+- `主EEG-DATA` として参照するIDは `EEG-DATA/eeg_dataset_summary_ja.csv` で全件実在（欠落 `0`）。
+- 助成実ID `G1-G6`（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）の参照可能性を再確認しました。
+- 実務方針は据え置きです。`1RQ=1提出判断` を固定し、汎用テーマ化せずRQ単位で申請文へ転記する運用を継続します。

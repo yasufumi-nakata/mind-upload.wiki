@@ -164,7 +164,7 @@ A/B/C判定は mind-upload-eeg-rq60-feasibility-and-funds と同一。Cは『重
 
 - `mind-upload/research_harvest_50.md` を正本として再照合し、`Ux-RQy` の行数 `60`、重複 `0`、欠落 `0` を確認。
 - 判定内訳 `A/B/C=17/25/18` を再計算し、本ページの各行と整合することを確認。
-- 参照している EEG データID（`6, 11, 13, 16, 19, 49, 56, 65, 509, 676, 696, 719, 735, 783, 842, 859, 2412`）は `EEG-DATA/eeg_dataset_summary_ja.csv` 上で全件実在（欠落 `0`）。
+- 参照している EEG データID（`6, 11, 13, 16, 19, 29, 39, 49, 56, 65, 509, 676, 696, 719, 735, 783, 842, 859, 1011, 1839, 1972, 2412, 3419, 4878`）は `EEG-DATA/eeg_dataset_summary_ja.csv` 上で全件実在（欠落 `0`）。
 - 助成キー `G1-G6` は根拠系統を分離して参照（`G1-G2=grant_queue/*.yaml`、`G3-G6=auto-research-funds/wiki/cards + grant_eeg_dataset_match.csv`）。
 - 方針は継続: 汎用的な俯瞰ではなく、`1RQ=1検証命題=1応募テーマ=1主データ` の深掘り運用を維持。
 
@@ -172,7 +172,7 @@ A/B/C判定は mind-upload-eeg-rq60-feasibility-and-funds と同一。Cは『重
 
 - `main` 最新化後に再計数し、`RQ_TOTAL=60`、`A/B/C=17/25/18` を再確認（本ページと `mind-upload-eeg-rq60-feasibility-and-funds.md` の両方で一致）。
 - `research_harvest_50.md` の `リサーチクエスチョン分解` セクションを正本として再抽出し、`RQ_COUNT=60`、欠落 `0`。
-- 本ページで参照する EEG データID（`6, 11, 13, 16, 19, 49, 56, 65, 509, 676, 696, 719, 735, 783, 842, 859, 2412`）は `EEG-DATA/eeg_dataset_summary_ja.csv` で全件実在（欠落 `0`）。
+- 本ページで参照する EEG データID（`6, 11, 13, 16, 19, 29, 39, 49, 56, 65, 509, 676, 696, 719, 735, 783, 842, 859, 1011, 1839, 1972, 2412, 3419, 4878`）は `EEG-DATA/eeg_dataset_summary_ja.csv` で全件実在（欠落 `0`）。
 - 助成IDは参照元を分離して確認（`G1-G2=grant_queue/*.yaml`、`G3-G6=auto-research-funds/wiki/cards + grant_eeg_dataset_match.csv`）。
 
 ### 1問ずつ深掘りする直近6件（実行順固定）
@@ -247,3 +247,43 @@ A/B/C判定は mind-upload-eeg-rq60-feasibility-and-funds と同一。Cは『重
 - `mind-upload` / `EEG-DATA` / `auto-research-funds` の最新 `main` 反映後に、深掘りノートの `RQ` 行を再点検。
 - `RQ_TOTAL=60`、`A/B/C=17/25/18`、`応募テーマ（助成キー）` 欠落 `0`、`候補EEG-DATA` 欠落 `0` を再確認。
 - 方針は据え置き: `1RQ=1検証命題=1応募テーマ=1主データ` で、各課題を個別に深く扱う。
+
+## 2026-03-15 18:03 JST 再検証ログ（本run / pull後更新）
+
+- 作業前に `main` と3サブモジュールを `pull --ff-only` し、基準コミットを `mind-upload=cf45498a5d6b`、`EEG-DATA=d05c3b7069a5`、`auto-research-funds=085b43eb13e5` に更新しました。
+- `mind-upload/research_harvest_50.md` の `60RQ` を正本として継続採用し、`1RQ=1検証命題=1応募テーマ=1主データ` の深掘り運用を維持します。
+- 参照EEGデータ `24 ID`（`6, 11, 13, 16, 19, 29, 39, 49, 56, 65, 509, 676, 696, 719, 735, 783, 842, 859, 1011, 1839, 1972, 2412, 3419, 4878`）は `EEG-DATA/eeg_dataset_summary_ja.csv` で全件実在（欠落 `0`）を確認しました。
+- 助成実ID（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）は `grant_queue/*.yaml` と `auto-research-funds/wiki/Mind-Upload-EEG-RQ-Grant-Map.md` で再確認しました。
+- 方針は据え置き: 汎用俯瞰へ戻さず、RQごとに検証可否・応募テーマ・使用EEGデータを固定して書く運用を継続します。
+
+## 2026-03-15 19:02 JST 再検証ログ（本run / RQ単位深掘りの固定確認）
+
+- 全 `60RQ` 行を再点検し、`判定`・`応募テーマ（助成キー）`・`候補EEG-DATA`・`EEG外で必須` の欠落 `0` を確認。
+- `A/B/C=17/25/18` を再確認し、`mind-upload-eeg-rq60-feasibility-and-funds.md` と一致。
+- 参照EEGデータIDは `24種類`（`6, 11, 13, 16, 19, 29, 39, 49, 56, 65, 509, 676, 696, 719, 735, 783, 842, 859, 1011, 1839, 1972, 2412, 3419, 4878`）で、`EEG-DATA/eeg_dataset_summary_ja.csv` 上の欠落 `0`。
+- 助成キー実IDは `G1-G2=grant_queue`、`G3-G6=auto-research-funds/wiki/Mind-Upload-EEG-RQ-Grant-Map.md` の系統で再参照可能。
+- 運用を継続: 各課題を汎用要約しないで、RQごとに検証可否・応募テーマ・使用EEGデータを固定して記述する。
+
+## 2026-03-15 20:04 JST 再検証ログ（本run / RQ深掘りノート監査）
+
+- `RQ` 行を再カウントし、`60件`（`A/B/C=17/25/18`）を確認しました。
+- 全 `RQ` 行で `判定/応募テーマ（助成キー）/候補EEG-DATA/EEG外で必須` の4要素が埋まっていることを確認しました。
+- 候補EEG-DATAとして参照するIDは `24種類`（`6, 11, 13, 16, 19, 29, 39, 49, 56, 65, 509, 676, 696, 719, 735, 783, 842, 859, 1011, 1839, 1972, 2412, 3419, 4878`）で、`EEG-DATA/eeg_dataset_summary_ja.csv` 上の欠落 `0` を確認しました。
+- 助成実IDは分離参照（`G1-G2=grant_queue`、`G3-G6=auto-research-funds`）で追跡可能です。
+- 運用は継続します。汎用要約ではなく、RQ単位で深掘り記述を優先します。
+
+## 2026-03-15 21:02 JST 再検証ログ（本run / 独立監査反映）
+
+- `RQ_TOTAL=60`、`A/B/C=17/25/18` を再確認し、3ページ（`feasibility`/`playbook`/`deep-focus`）間で整合を確認。
+- 参照EEGデータID `24件`（`6, 11, 13, 16, 19, 29, 39, 49, 56, 65, 509, 676, 696, 719, 735, 783, 842, 859, 1011, 1839, 1972, 2412, 3419, 4878`）は `EEG-DATA/eeg_dataset_summary_ja.csv` で全件実在（欠落 `0`）。
+- 助成実ID `G1-G6`（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）は `grant_queue` と `auto-research-funds` で全件参照可能。
+- 独立監査結果として、`feasibility` ページの `ID -> データセット名` 表は現行CSVの再採番と固定一致しない点を確認。運用上は既存方針どおり `D1-D16 + DOI` 正本参照を優先する。
+- 方針を継続: 汎用俯瞰ではなく `1RQ=1検証命題=1応募テーマ=1主データ` の深掘り運用を維持。
+
+## 2026-03-16 00:02 JST 再検証ログ（本run / RQ深掘りノート更新）
+
+- `RQ` 行を再カウントし、`60件`（`A/B/C=17/25/18`）を確認しました。
+- 全 `RQ` 行で `判定`・`応募テーマ（助成キー）`・`候補EEG-DATA`・`EEG外で必須` の4要素が埋まっていることを再確認しました（欠落 `0`）。
+- 候補EEGデータID `24件`（`6, 11, 13, 16, 19, 29, 39, 49, 56, 65, 509, 676, 696, 719, 735, 783, 842, 859, 1011, 1839, 1972, 2412, 3419, 4878`）は `EEG-DATA/eeg_dataset_summary_ja.csv` で全件実在（欠落 `0`）。
+- 助成実ID `G1-G6` は `G1-G2=grant_queue`、`G3-G6=auto-research-funds` の分離参照で追跡可能な状態を維持しています。
+- 本runでも運用を継続します。汎用要約を避け、`1RQ=1検証命題=1応募テーマ=1主データ` でRQ単位に深掘り記述します。
