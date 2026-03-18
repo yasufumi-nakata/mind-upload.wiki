@@ -26,7 +26,7 @@
 
 ## 文献・参加
 - [Wiki: How to read the literature and evidence page](https://github.com/yasufumi-nakata/mind-upload/wiki/literature-and-evidence-reading)
-- [Wiki: How to read document source types and status labels](https://github.com/yasufumi-nakata/mind-upload/wiki/paper-source-types-and-evidence-status)
+- [Wiki: How to read source types, status labels, and evidence classes](https://github.com/yasufumi-nakata/mind-upload/wiki/paper-source-types-and-evidence-status)
 - [Wiki: How to read suggestions and status labels](https://github.com/yasufumi-nakata/mind-upload/wiki/proposal-status-reading)
 - [Wiki: How to write your first issue](https://github.com/yasufumi-nakata/mind-upload/wiki/issue-writing-basics)
 - [Wiki: Basics of deciding where to put new information](https://github.com/yasufumi-nakata/mind-upload/wiki/content-placement-basics)
@@ -34,6 +34,7 @@
 
 ## その他
 - [Mind-upload RQ60 Application Playbook (RQ unit fixed)](https://github.com/yasufumi-nakata/mind-upload/wiki/mind-upload-eeg-rq60-grant-dataset-playbook)
+- [Mind-upload RQ60 Deep Evaluation Cards (EEG-DATA × auto-research-funds)](https://github.com/yasufumi-nakata/mind-upload/wiki/mind-upload-rq60-deep-evaluation-cards)
 - [Mind-upload RQ60 Deep focus notes (EEG-DATA × Grant)](https://github.com/yasufumi-nakata/mind-upload/wiki/mind-upload-rq60-deep-focus-notes)
 - [Mind-upload RQ60 × EEG-DATA 検証可否と助成テーマ（深掘り版）](https://github.com/yasufumi-nakata/mind-upload/wiki/mind-upload-eeg-rq60-feasibility-and-funds)
 - [Wiki: 4 paths to follow after Verification](https://github.com/yasufumi-nakata/mind-upload/wiki/verification-next-routes)
