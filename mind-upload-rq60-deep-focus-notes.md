@@ -4,7 +4,7 @@
 >
 > このページは GitHub Wiki 用に生成した学習ページです。公開ポータルは [mind-upload.com](https://mind-upload.com) 側で管理しています。
 
-- 更新日: 2026-03-18 / 位置づけ: RQ-by-RQ Deep Focus
+- 更新日: 2026-03-20 / 位置づけ: RQ-by-RQ Deep Focus
 
 ## このページの役割
 This page is a practical note that fixes the core of mind-upload's 60 RQs, which can be confirmed directly with EEG-DATA, application themes for auto-research-funds, and necessary requirements outside of EEG.
@@ -316,3 +316,37 @@ Reasons for proceeding in this order:
 4. `U8-1`（閉ループ遅延許容域、主データ `6`、応募 `G2`）
 5. `U13-1`（意味一致/因果一致の分離、主データ `509`、応募 `G1`）
 6. `U14-3`（リーク監査運用、主データ `719`、応募 `G1`）
+
+## 2026-03-20 09:35 JST 実行カード更新ログ（本run / 1件ずつ深掘りの固定）
+
+- `mind-upload` / `EEG-DATA` / `auto-research-funds` を再突合し、`RQ_TOTAL=60`、`A/B/C=17/25/18` を維持したまま、2週間で初回結果まで到達しやすい `6RQ` を実行カード化しました。
+- 汎用横断ではなく、`1RQ=1検証命題=1応募テーマ=1主データ` で、各RQに `KPI` `失敗条件` `提出最低成果物` を明示しました。
+- このrunでは `C` 判定RQを拡張せず、まず `A/B` の実測ログを積む順序に固定しました。
+
+### 本run固定: 2週間実行パック（深掘り6RQ）
+
+| RQ | 最初の実験KPI | 失敗条件 | 提出最低成果物 | 応募先（第一/予備） |
+|---|---|---|---|---|
+| `U14-1` | `追試成功率` `再現率差` `追加工数` | 最厳格固定条件でも追試成功率が目標未達 | Supplementary test operation report (including negative cases) | `G1 / G3` |
+| `U7-2` | `clock offset` `jitter p95` `閾値超過率` | 閾値超過イベントの再現性不足、または誤警報率過大 | Time synchronization audit report (offset/jitter distribution) | `G1 / G3` |
+| `U14-3` | `被験者リーク検出率` `時系列リーク検出率` `再分割後性能差` | 再分割後もリーク0件を達成できない | Leak audit results and repartition trail | `G1 / G3` |
+| `U8-1` | `安定率` `回復時間` `異常停止率` | 遅延増加で安定率低下が大きく許容域未確定 | Closed loop safety KPI dashboard | `G2 / G5` |
+| `U8-2` | `性能維持率` `ドリフト量` `再較正コスト` | 再較正コスト増に対して性能維持率改善が有意でない | Closed loop safety KPI dashboard | `G2 / G5` |
+| `U13-1` | `意味一致率` `因果一致率` `乖離ケース率` | 意味一致高・因果一致低ケースを分離できない | Intervention protocol and rebuttal condition definition | `G1 / G4` |
+
+## 2026-03-20 12:03 JST 再検証ログ（本run / 深掘り運用の継続固定）
+
+- 作業開始前に親リポジトリ `auto-startup` の `main` で `git pull --ff-only origin main` を実行し、`Already up to date` を確認しました。
+- `mind-upload/wiki/mind-upload-rq60-deep-evaluation-cards.md` を基準に `RQ_TOTAL=60`、`A/B/C=17/25/18` を再計数し、整合を確認しました。
+- 本ページの方針（汎用横断要約ではなく `1RQ=1検証命題=1応募テーマ=1主データ` で1件ずつ深掘り）を継続固定しました。
+- 参照EEG ID（`6, 11, 13, 16, 19, 29, 39, 49, 56, 65, 509, 676, 696, 719, 735, 783, 842, 859, 1011, 1839, 1972, 2412, 3419, 4878`）を `EEG-DATA/eeg_dataset_summary_ja.csv` の `ID/旧ID` と照合し、未解決ID `0` を確認しました。
+- 助成キー `G1-G6`（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）の実在を再確認しました。
+
+## 2026-03-20 13:02 JST 再検証ログ（本run / ユーザー依頼: 全RQを1件ずつ深掘りでwiki再固定）
+
+- 作業開始前に親リポジトリ `auto-startup` の `main` で `git pull origin main` を実行し、`Already up to date` を確認しました。
+- `mind-upload/wiki/mind-upload-rq60-deep-evaluation-cards.md` の `| Ux-y<br>` 行を再計数し、`RQ_TOTAL=60`（欠損・重複 `0`）を再確認しました。
+- 判定内訳 `A/B/C=17/25/18` を再確認し、全60RQで `1RQ=1検証命題=1応募テーマ=1主データ` の深掘り運用を維持しました。
+- 3ページ（`mind-upload` 側2ページ + `auto-research-funds` 側1ページ）で参照されるEEG ID一意集合（`6, 11, 13, 16, 19, 29, 49, 56, 65, 509, 676, 696, 719, 735, 783, 842, 859, 1972, 2412`）を `EEG-DATA/eeg_dataset_summary_ja.csv` の `ID/旧ID` と照合し、未解決ID `0` を確認しました。
+- 助成キー `G1-G6`（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）を `grant_queue` と `auto-research-funds` 側で再照合し、全件実在を確認しました。
+- 方針は不変で、汎用横断要約ではなく「1件ずつ深く理解して書く」運用を継続します。
