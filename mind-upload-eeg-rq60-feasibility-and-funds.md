@@ -2,9 +2,9 @@
 
 > RQごとに検証設計と応募テーマまで接続する
 >
-> このページは GitHub Wiki 用に生成した学習ページです。公開ポータルは [mind-upload.com](https://mind-upload.com) 側で管理しています。
+> This learning page is generated for GitHub Wiki. The public portal is managed on [mind-upload.com](https://mind-upload.com).
 
-- 更新日: 2026-03-27 / 位置づけ: RQ-by-RQ Deep Dive
+- Updated: 2026-03-29 / Role: RQ-by-RQ Deep Dive
 
 ---
 
@@ -14,7 +14,7 @@
 >
 > このページは GitHub Wiki 用に生成した学習ページです。公開ポータルは [mind-upload.com](https://mind-upload.com) 側で管理しています。
 
-- 更新日: 2026-03-27 / 位置づけ: RQ-by-RQ Deep Dive
+- 更新日: 2026-03-29 / 位置づけ: RQ-by-RQ Deep Dive
 
 ## このページの役割
 このページは research_harvest_50 の60 RQを対象に、EEG-DATAで解ける範囲をA/B/Cで判定し、各RQごとの検証設計・応募テーマ・使うデータセットIDをまとめた実務版です。
@@ -46,6 +46,69 @@ U10/U12/U15の一部RQはEEG単独で解決できないため、不可と判定�
 - `A`: 17件
 - `B`: 25件
 - `C`: 18件
+
+## 今回の深掘り実行パック（2026-03-29 05:55 JST, EEG-DATA実在面 + 現行助成面の再検証）
+
+本runでは、既存の `6RQ` 深掘りパックを維持したまま、`EEG-DATA` 側の実在 bucket と `auto-research-funds` 側の現行 card 実体を再固定いたしました。総論を増やさず、`1RQ=1検証命題=1主データ群=1助成レーン` の粒度をさらに厳密にいたします。
+
+| RQ | EEG-DATA bucket（今回の主アンカー） | 主/予備Dアンカー | 実データ条件（最低限） | 現行助成レーン | EEG単独でまだ主張しないこと |
+|---|---|---|---|---|---|
+| U0-2 | biometric authentication / cross-session transfer (`D02`) | 主: `D02` / 予備: `D11`, `D23` | repeated sessions, same-subject labels, task variation, timestamp/QC, device metadata | レーン: `G2/G3` / 実card: `G3=9Lx4dPK6a4k2gOb7` | 同一性の哲学的十分条件までは主張しない。同期妥当性つき識別KPIに限定。 |
+| U1-4 | source localization / direct validation (`D08`) | 主: `D08` / 予備: `D11`, `D19` | high-density EEG, intervention ground-truth, head-model or iEEG disclosure, rerunnable pipeline | レーン: `G1/G4` / 実card: `G4=Drbm6vBRDJkn0NGJ` | solver 優劣を一般脳状態の完全回復へ直結させない。 |
+| U7-6 | simultaneous EEG-fMRI / EEG-fNIRS / missing-modality robustness (`D11`) | 主: `D11` / 予備: `D15`, `D23` | same-trial synchronization, BIDS-sidecar provenance, missing-modality policy, subject-session count | レーン: `G1/G3` / 実card: `G3=9Lx4dPK6a4k2gOb7` | multimodal bundle 成功を「共通状態変数の解決」とは呼ばない。 |
+| U8-6 | longitudinal / closed-loop online adaptation (`D12`) | 主: `D12` / 予備: `D20`, `D21` | online labels, latency-jitter log, fixed-vs-recalibrated decoder disclosure, failure registry | レーン: `G2/G5` / 実card: `G5=871pw3rLjNPKgqA0` | same-session 成功だけで週〜月運用の耐久性を主張しない。 |
+| U11-3 | sleep-consciousness / anesthesia-sedation / DoC biomarkers (`D17`) | 主: `D17` / 予備: `D14`, `D16` | same-cohort calibration, continuous recordings, hypnogram or sedation-stage labels, pharmacology or perturbation log | レーン: `G2/G4` / 実card: `G4=Drbm6vBRDJkn0NGJ` | 理論勝敗や意識の本質指標の確定までは主張しない。 |
+| U13-2 | speech production / reconstruction-decoding (`D10`) | 主: `D10` / 予備: `D03`, `D09` | stimulus/audio/transcript alignment, overt-vs-covert control, leak-free split, BIDS or equivalent provenance | レーン: `G1/G4` / 実card: `G4=Drbm6vBRDJkn0NGJ` | brain-to-text 成功を模倣分離や保存成功の証拠とは呼ばない。 |
+
+補足:
+
+- `G1/G2` は固定レーンであり、現行の助成 card 実体ではありません。
+- 現行の card 実体は `G3-G6` です。
+- 現行 card の一覧正本は `auto-research-funds/wiki/Mind-Upload-Current-Funding-Shortlist.md` として固定いたしました。
+
+## 今回の深掘り実行パック（2026-03-29 02:04 JST, 現行site audit反映パック）
+
+本runでは、直前の「可解性優先パック」を崩さず、その上で現行 `mind-upload` の site deepening audit が強く更新した論点を `6RQ` に限定して反映いたしました。汎用横断へ戻さず、`1RQ=1検証命題=1応募テーマ=1主データ` を維持いたします。
+
+| RQ | 今回固定する最小命題 | 提出テーマ（そのまま応募見出しへ使う軸） | 第一/予備応募先 | 主データ（主/予備） | 反映した現行site論点 | 初手KPI | 停止条件 |
+|---|---|---|---|---|---|---|---|
+| U0-2 | 同期ずれを `clock offset + jitter p95 + state-feature collapse rate` の3指標で固定し、同一性評価が計測誤差へ引きずられる境界を先に切ります。 | Temporal-validity-aware identity synchronization audit | `G2 / G3` | 主: `D02 CSTE: A Dataset for Cross-Sessions and Cross-Tasks EEG Biometrics` / 予備: `D11 A multi-session simultaneous EEG-fMRI dataset with online experience sampling`, `D23 EEG, PPG, GSR signals for rehabilitation fatigue detection` | `Temporal Validity Card` と `state annotation` の分離 | `clock offset p95` `state-feature collapse rate` `resync recovery rate` | 再同期後も `state-feature collapse rate` が収束せず、同一性判定の改善が再現しない場合。 |
+| U1-4 | 逆問題の公開基準を点推定ではなく `posterior interval + reanalysis agreement` へ固定し、solver 改善と不確実性公開を分離します。 | Posterior-aware inverse benchmark and disclosure standard | `G1 / G4` | 主: `D08 Simultaneous human intracerebral stimulation and HD-EEG, ground-truth for source localization methods` / 予備: `D11 A multi-session simultaneous EEG-fMRI dataset with online experience sampling`, `D19 CerebellarTMSEEGData` | inverse route の4ゲート読解 | `interval coverage` `posterior-width stability` `reanalysis agreement` | 区間被覆率が継続逸脱し、後方分布公開で手法順位が不安定化する場合。 |
+| U7-6 | 欠損モダリティ下でも結論を維持できる最小観測セットを `conclusion agreement + warning recall + complete-case bias` で固定します。 | Missing-modality robust multimodal audit package | `G1 / G3` | 主: `D11 A multi-session simultaneous EEG-fMRI dataset with online experience sampling` / 予備: `D15 A simultaneous EEG-fNIRS dataset for investigating working memory load`, `D23 EEG, PPG, GSR signals for rehabilitation fatigue detection` | `bundle robustness gate` と `missing-modality policy` の独立開示 | `conclusion agreement rate` `warning recall` `complete-case bias` | full-modality 基準との一致率下限を満たさず、欠損条件で安全警告の見逃しが増える場合。 |
+| U8-6 | 閉ループの再学習間隔を `fixed-decoder durability` と `rescue-mode recalibration burden` に分けて固定します。 | Longitudinal recalibration scheduling for closed-loop safety | `G2 / G5` | 主: `D12 Longitudinal MI-BCI training with transcutaneous spinal stimulation` / 予備: `D20 Closed-loop auditory stimulation targeting REM oscillations`, `D21 NeuroSimo: closed-loop EEG/EMG-guided TMS` | `same-session fast` と `deployable chronic loop` の分離 | `performance decay rate` `safety margin` `retraining cost` | 再学習コスト増に対して性能維持と安全余裕の改善が再現しない場合。 |
+| U11-3 | 理論対立点を単一計画へ落とす際、`construct validity / perturbational validity / same-cohort calibration / incremental validity` の4ゲートを必須にします。 | 4-gate consciousness proxy conflict test | `G2 / G4` | 主: `D17 DoC EEG biomarker pilot (preliminary ML outcome detection)` / 予備: `D14 PK-NMM EEG simulation during propofol anesthesia`, `D16 Aalborg University Wearable Sleep Study (AAUWSS)` | consciousness theory map の 4-gate 読み | `same-cohort calibration gap` `indicator divergence width` `incremental validity` | 指標乖離が理論予測と整合せず、same-cohort calibration を固定できない場合。 |
+| U13-2 | 言語デコードを一括りにせず、`brain-minus-prior baseline` を含む hallucination/整合監査へ分解して固定します。 | Neural-hallucination alignment audit for mimic separation | `G1 / G4` | 主: `D10 3M-CPSEED: EEG dataset for overt/silent/imagined speech` / 予備: `D03 Multimodal Fusion System for Cognitive Load Assessment`, `D09 VICODEV dataset` | language route split と `Neural Contribution Card` | `semantic alignment` `brain-minus-prior gap` `misalignment rate` | prompt 依存の寄与を分離できず、神経由来の差分が再現しない場合。 |
+
+実行順（本run固定）:
+
+1. `U0-2`
+2. `U1-4`
+3. `U7-6`
+4. `U8-6`
+5. `U11-3`
+6. `U13-2`
+
+## 今回の深掘り実行パック（2026-03-29 01:37 JST, 可解性優先のA/B実装パック）
+
+今回は「全体をもう一度広く要約する」更新は行わず、`A/B` 判定の中でも EEG-DATA だけで最初の実験と応募テーマを切りやすい `6RQ` を固定いたしました。
+
+| RQ | 今回固定する最小命題 | 提出テーマ（そのまま応募見出しへ使う軸） | 第一/予備応募先 | 主データ（主/予備） | 初手KPI | 停止条件 |
+|---|---|---|---|---|---|---|
+| U1-1 | 既知刺激位置に対する `prior` 別逆解誤差の序列を固定する。 | 高密度EEG ground-truth を用いた逆問題 prior selection benchmark | `G1 / G4` | 主: `ID 56 Intracerebral stimulation + HD-EEG (ground-truth)` / 予備: `ID 676 Simultaneous EEG-fMRI XP1`, `ID 1839 CerebellarTMSEEGData` | `位置誤差` `被覆率` `手法順位一致率` | 誤差序列が再現せず、被覆率が継続逸脱する場合。 |
+| U4-2 | 最小介入で反証可能な因果主張までに限定して固定する。 | 刺激・撹乱入り最小 causal verification package | `G1 / G4` | 主: `ID 19 HiPi pinprick stimulation EEG` / 予備: `ID 56 Intracerebral stimulation + HD-EEG (ground-truth)`, `ID 1839 CerebellarTMSEEGData` | `介入あり/なし差` `符号一致率` `反事実誤差` | 介入差分が再現せず、符号一致率が基準未達のままの場合。 |
+| U7-1 | 同期/QC/刺激ログの必須項目欠損率を BIDS 拡張監査として固定する。 | BIDS拡張による同期・QC・刺激ログ監査基盤 | `G1 / G3` | 主: `ID 676 Simultaneous EEG-fMRI XP1` / 予備: `ID 783 Simultaneous EEG-fNIRS working memory`, `ID 4878 EEG+PPG+GSR rehabilitation fatigue` | `必須項目充足率` `欠損ログ率` `再解析成功率` | 必須項目を再構成できず、再解析成功率が継続的に下回る場合。 |
+| U11-1 | `PCI近似/LZ/wSMI` の順位保存を状態差ごとに比較し、理論横断I/Oを固定する。 | 麻酔・睡眠・DoCをまたぐ awareness proxy ranking study | `G2 / G4` | 主: `ID 735 PK-NMM propofol anesthesia EEG simulation` / 予備: `ID 842 AAUWSS wearable sleep study`, `ID 859 DoC EEG biomarker pilot` | `順位保存率` `偽陽性率` `状態遷移境界一致率` | 状態間で順位が安定せず、失敗条件を先に定義できない場合。 |
+| U13-5 | 同一デコーダで知覚条件と想起条件を比較し、分岐点だけを固定する。 | 知覚/想起分岐を使った mimicry-mechanism separation | `G1 / G4` | 主: `ID 13 Multimodal Fusion EEG + Eye-tracking` / 予備: `ID 509 3M-CPSEED overt/silent/imagined speech EEG`, `ID 65 VICODEV driving distraction multimodal` | `意味一致率` `機構差検出率` `知覚→想起劣化点` | 分岐点が安定せず、知覚/想起の差を対照条件で固定できない場合。 |
+| U14-4 | Model Card / Dataset Card を評価契約の必須項目へ統合し、追試可否を固定する。 | Model Card / Dataset Card integrated reproducibility contract | `G1 / G3` | 主: `ID 6 Acquisition delay of wireless EEG` / 予備: `ID 56 Intracerebral stimulation + HD-EEG (ground-truth)`, `ID 719 Ubiquitous P300 benchmark` | `カード必須項目充足率` `追試成功率` `リーク監査反映率` | カード整備を入れても追試成功率が改善せず、監査項目が運用へ落ちない場合。 |
+
+実行順（本run固定）:
+
+1. `U1-1`
+2. `U4-2`
+3. `U7-1`
+4. `U11-1`
+5. `U13-5`
+6. `U14-4`
 
 ## U別・助成テーマ×EEG-DATA実行マップ（全RQ再点検）
 
@@ -89,6 +152,113 @@ U10/U12/U15の一部RQはEEG単独で解決できないため、不可と判定�
 4. `U8-5`
 5. `U11-4`
 6. `U14-6`
+
+## 今回の深掘り実行パック（2026-03-27 22:01 JST, 2週間で初回結果まで）
+
+汎用横断の更新ではなく、前runと重複しない `6RQ` を固定し、`1RQ=1検証命題=1応募テーマ=1主データ` で深掘りします。
+
+| RQ | 選定理由（1件ずつ深掘りする理由） | 最初の実験KPI | 失敗条件（このrunでの停止条件） | 提出最低成果物 | 応募先（第一/予備） |
+|---|---|---|---|---|---|
+| U0-1 | 観測一致と介入一致を分離しないまま同一性を語ると過大主張になりやすいため、最小判定軸を先に固定する。 | `セッション外AUC` `観測一致率` `介入応答一致率` | 二軸のどちらかが閾値未達で、同一条件再実行でも改善しない。 | Intervention protocol and rebuttal condition definition | `G2 / G3` |
+| U1-3 | 逆解法間の乖離はU1全体の再現性ボトルネックなので、手法順位の安定性を先に監査する。 | `手法順位一致率` `逆解誤差` `不確実性被覆率` | 手法順位が分割条件で反転し、順位一致率が基準を下回る。 | Inverse problem reproduction report (error/uncertainty) | `G1 / G4` |
+| U4-4 | 反証閾値がない因果同値は運用できないため、失敗宣言条件を先に数値化する。 | `反証閾値超過率` `介入あり/なし差` `符号反転率` | 反証閾値が条件ごとに不安定で、再現時に閾値妥当性を維持できない。 | Causal verification report (minimum intervention claim) | `G1 / G4` |
+| U7-5 | 前処理差分の自動監査は再現運用の中心で、release block条件を先に固定すると実装速度が落ちにくい。 | `再現率差` `release block発火率` `再実行時間` | ブロック条件が過敏/鈍感で、同一障害の検出再現性が低い。 | Threshold search notebook and selection rationale table | `G1 / G3` |
+| U12-6 | 同意撤回時の権限剥奪は技術監査ログへの接続が必須なので、制度RQでも実装可能な最小ログ仕様を先に作る。 | `監査証跡完全性` `権限剥奪反映時間` `欠損ログ率` | 剥奪イベントが監査ログで追跡不能、または反映時間が上限超過。 | System audit requirements table (technical log compatible) | `G2 / G6` |
+| U15-2 | neurorightsを理念のままにせず監査項目へ写像できるかが提出可否を左右するため、技術ログとの橋渡しを先行する。 | `法令適合率` `監査項目充足率` `停止基準発動時間` | 監査項目が技術ログへ落とせず、停止/更新条件と接続できない。 | System integrated audit report (suspension/renewal conditions) | `G2 / G6` |
+
+実行順（本run固定）:
+
+1. `U0-1`
+2. `U1-3`
+3. `U4-4`
+4. `U7-5`
+5. `U12-6`
+6. `U15-2`
+
+## 今回の深掘り実行パック（2026-03-28 09:40 JST, 2週間で初回結果まで）
+
+汎用横断の更新ではなく、過去runの連続実行と重複しにくい `6RQ` を固定し、`1RQ=1検証命題=1応募テーマ=1主データ` で深掘りします。
+
+| RQ | 選定理由（1件ずつ深掘りする理由） | 最初の実験KPI | 失敗条件（このrunでの停止条件） | 提出最低成果物 | 応募先（第一/予備） |
+|---|---|---|---|---|---|
+| U0-3 | 同一人物内の状態ドリフトを時間遅延込みで評価しないと、同一性主張が静的一致に偏るため。 | `時系列一致率` `遅延補正後誤差` `再計測時の閾値安定性` | 遅延補正で一致率が改善せず、閾値がセッション間で反転する。 | Threshold search notebook and selection rationale table | `G2 / G3` |
+| U3-2 | マルチモーダル統合の寄与を分解しないまま性能だけを比較すると、EEG単独境界を誤認しやすいため。 | `統合寄与率` `EEG単独差分` `外部依存残差` | 統合寄与の符号が不安定で、外部依存残差を説明できない。 | Boundary expansion evaluation report (single/integrated comparison) | `G2 / G6` |
+| U4-1 | 介入と反事実の差分を最小主張へ接続しないと、因果主張が相関主張へ退化しやすいため。 | `介入効果量` `反事実誤差` `符号反転率` | 反事実誤差が上限を超え、符号反転が連続発生する。 | Intervention protocol and rebuttal condition definition | `G1 / G4` |
+| U7-2 | 同期監査は収録-前処理-再学習で誤差伝播するため、運用KPI化しないと再現不能障害が残るため。 | `同期ずれ分布` `再実行一致率` `QC失敗率` | 同期ずれが収束せず、再実行一致率が基準未達のまま。 | Time synchronization audit report (offset/jitter distribution) | `G1 / G3` |
+| U11-2 | 指標比較を失敗条件付きで設計しないと、理論比較が事後解釈に流れやすいため。 | `順位保存率` `失敗条件再現率` `理論間乖離幅` | 順位保存率が基準未達で、失敗条件の再現ができない。 | Theoretical comparison I/O specifications and calculation budget | `G2 / G4` |
+| U15-1 | 停止/更新条件の技術ログ接続を先に固定しないと、制度提出で監査証跡が不足しやすいため。 | `停止判定遅延` `監査証跡完全性` `権限変更反映時間` | 停止判定が遅延し、監査ログ欠損が継続する。 | System integrated audit report (suspension/renewal conditions) | `G2 / G6` |
+
+実行順（本run固定）:
+
+1. `U0-3`
+2. `U3-2`
+3. `U4-1`
+4. `U7-2`
+5. `U11-2`
+6. `U15-1`
+
+## 今回の再検証ログ（2026-03-28 09:40 JST）
+
+本runでは、既存の `RQ60` マップを汎用要約へ戻さず、RQ単位の深掘り監査を再実行しました。今回は `U0-3/U3-2/U4-1/U7-2/U11-2/U15-1` を固定しています。
+
+更新したこと（RQ単位）:
+
+- `U0-3`: 同一性判定に時間遅延補正を組み込み、静的一致のみでの合格を禁止。
+- `U3-2`: 統合条件の寄与率を必須記載化し、EEG単独境界を明示する運用に更新。
+- `U4-1`: 介入効果と反事実誤差を同時監査し、因果主張の最小条件を固定。
+- `U7-2`: 同期ずれの分布と再実行一致率を運用KPIとして固定。
+- `U11-2`: 理論比較を失敗条件付きI/O仕様へ接続し、事後解釈を抑制。
+- `U15-1`: 停止/更新条件を監査ログへ写像する制度接続導線を明文化。
+
+整合チェック（再実施）:
+
+- `RQ見出し=60件`（`### Ux-y`）を維持。
+- 判定内訳 `A/B/C=17/25/18` は不変。
+- EEG参照運用ID集合（`6,11,13,16,19,49,56,65,509,676,696,719,735,783,842,859,2412`）は最新 `EEG-DATA/eeg_dataset_summary_ja.csv` で旧ID列（`旧ID`）に欠損 `0`。
+- 応募キー `G1-G6`（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）の参照整合を再確認。
+- 方針は継続して `1RQ=1検証命題=1応募テーマ=1主データ` を維持。
+
+## 今回の再検証ログ（2026-03-29 01:37 JST）
+
+本runでは、`A/B` 判定の中でも EEG-DATA だけで最初の実験と応募テーマを切りやすい `6RQ` を優先いたしました。汎用横断へ戻さず、`U1-1/U4-2/U7-1/U11-1/U13-5/U14-4` を固定しています。
+
+更新したこと（RQ単位）:
+
+- `U1-1`: 既知刺激位置つき高密度EEGを使う `prior selection benchmark` として固定し、逆問題の初手を誤差序列へ限定しました。
+- `U4-2`: 最小介入で反証可能な causal verification へ主張を絞り、相関主張への後退を防ぐ停止条件を先に書きました。
+- `U7-1`: BIDS 拡張の必須ログ項目を成果物へ昇格し、再解析成功率を最小KPIに固定しました。
+- `U11-1`: 麻酔・睡眠・DoC をまたぐ順位保存率を前提にし、理論比較を `失敗条件付き` に限定しました。
+- `U13-5`: 知覚/想起で同一デコーダの分岐点のみを扱い、意味復元の過読を避ける運用に更新しました。
+- `U14-4`: Model Card / Dataset Card を再現性契約の必須項目として扱い、カードが追試成功率へ効くかで判定する形に固定しました。
+
+整合チェック（再実施）:
+
+- `mind-upload/wiki/mind-upload-rq60-deep-evaluation-cards.md` の `RQ_TOTAL=60`、`A/B/C=17/25/18` を再確認しました。
+- `mind-upload/wiki/mind-upload-rq60-rq-by-rq-deep-dossiers.md` の `### Ux-y` 見出し `60件` を再確認しました。
+- ディープ評価カードから抽出した旧ID `24件`（`6,11,13,16,19,29,39,49,56,65,509,676,696,719,735,783,842,859,1011,1839,1972,2412,3419,4878`）は、`EEG-DATA/eeg_dataset_summary_ja.csv` の `旧ID` 列で欠損 `0` でした。
+- 応募キー `G1-G6`（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）の参照整合を再確認しました。
+- 方針は継続して `1RQ=1検証命題=1応募テーマ=1主データ` を維持いたします。
+
+## 今回の再検証ログ（2026-03-27 22:01 JST）
+
+本runでは、既存の `RQ60` マップを汎用要約へ戻さず、RQ単位の深掘り監査を再実行しました。前runと重複しないように、今回の固定6RQは `U0-1/U1-3/U4-4/U7-5/U12-6/U15-2` としています。
+
+更新したこと（RQ単位）:
+
+- `U0-1`: 同一性判定を `観測一致` と `介入一致` の二軸で固定し、単軸主張を禁止する運用に更新。
+- `U1-3`: 逆解法間の順位反転を停止条件に追加し、分割条件依存の過大主張を抑制。
+- `U4-4`: 反証閾値を先に宣言する方針を明文化し、因果同値の失敗宣言を運用仕様へ接続。
+- `U7-5`: 前処理差分CIで `release block` 閾値を主成果物に昇格。
+- `U12-6`: 同意撤回イベントの監査証跡設計を、制度RQの最小実装要件として固定。
+- `U15-2`: neurorights監査項目を停止/更新条件の技術ログへ写像する導線を明文化。
+
+整合チェック（再実施）:
+
+- `RQ見出し=60件`（`### Ux-y`）を維持。
+- 判定内訳 `A/B/C=17/25/18` を `mind-upload/wiki/mind-upload-rq60-deep-evaluation-cards.md` から再計数して確認。
+- EEG参照ID集合（`6,11,13,16,19,49,56,65,509,676,696,719,735,783,842,859,2412`）は最新 `EEG-DATA/eeg_dataset_summary_ja.csv` で欠損 `0`（`17/17`）を確認。
+- 応募キー `G1-G6`（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）の参照整合を再確認。
+- 方針は継続して `1RQ=1検証命題=1応募テーマ=1主データ` を維持。
 
 ## 今回の再検証ログ（2026-03-27 05:12 JST）
 
@@ -885,7 +1055,7 @@ U10/U12/U15の一部RQはEEG単独で解決できないため、不可と判定�
 | RQ | 判定 | 第一/予備応募先 | 主データ（Dアンカー） | 今回固定した深掘りポイント |
 |---|---|---|---|---|
 | U4-3 | B | `G1 / G4` | `D05`（補助 `D08`） | 介入あり/なしで `PEHE + log-likelihood` の二軸比較を固定し、理論順位の反転を停止条件に設定。 |
-| U11-1 | B | `G2 / G4` | `D12`（補助 `D14/D15`） | PCI近似/LZ/摂動応答の順位保存率を同一I/O条件で比較し、`80%` を運用閾値化。 |
+| U11-1 | B | `G2 / G4` | `D14`（補助 `D16/D17`） | PCI近似/LZ/摂動応答の順位保存率を同一I/O条件で比較し、`80%` を運用閾値化。 |
 | U15-2 | C | `G2 / G6` | `D07`（補助 `D20/D21`） | neurorights条項を監査ログ項目へ写像し、同意撤回時の権限剥奪ログ欠損を停止条件に設定。 |
 
 補足:
@@ -1081,3 +1251,155 @@ U10/U12/U15の一部RQはEEG単独で解決できないため、不可と判定�
 - 参照EEG ID（`6,11,13,16,19,29,39,49,56,65,509,676,696,719,735,783,842,859,1011,1839,1972,2412,3419,4878`）を `EEG-DATA/eeg_dataset_summary_ja.csv` と照合し、欠落 `0` を確認しました。
 - 助成キー `G3-G6` のカード実体（`9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）は `auto-research-funds/wiki/cards/` で存在確認済みです。
 - 本runは汎用横断更新を増やさず、次の6RQを深掘り優先キューとして固定します: `U0-4`, `U1-1`, `U4-2`, `U8-1`, `U13-3`, `U14-3`。
+
+## 2026-03-27 15:03 JST 再検証ログ（本run / 6RQディープバッチ追加）
+
+- 本runは汎用横断要約ではなく、`U0-2/U1-4/U3-4/U8-4/U12-2/U14-5` の6RQを深掘り対象として固定しました。
+- 各RQで `EEGで確定できる最小境界` と `外部依存境界` を分離し、`1RQ=1検証命題=1応募テーマ=1主データ` の運用を維持しました。
+- 参照ID（`6, 11, 13, 16, 29, 39, 56, 509, 676, 696, 719, 1839, 1972, 2412`）は最新 `EEG-DATA/eeg_dataset_summary_ja.csv` で欠落 `0` を確認しました。
+- 助成キー `G1-G6`（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）の参照整合を再確認しました。
+
+## 今回の再検証ログ（2026-03-27 21:03 JST）
+
+本runでは、`60RQ` の全件マップを維持したまま、汎用横断サマリを増やさず `1RQ=1検証命題=1応募テーマ=1主データ` で非重複6RQを深掘り固定しました。
+
+更新したこと（RQ単位）:
+
+- `U0-3`（A）: タスク別閾値と過学習除外条件を、セッション外性能を基準に固定。
+- `U1-3`（B）: MNE/beamformer/Champagne の乖離率比較を、判定規則の一次根拠として固定。
+- `U3-4`（C）: 必要最小構成はEEG単独で確定しない前提を明示し、代理KPI運用へ境界固定。
+- `U8-4`（B）: 異常検知遅延とフェイルセーフ発動時間を同時KPIにして評価契約へ接続。
+- `U13-4`（B）: 模倣スコア単独合格を禁止し、因果整合との二重閾値を固定。
+- `U14-4`（A）: Model Card / Dataset Card を監査必須項目として契約統合する運用へ固定。
+
+本run固定6RQ（深掘り順）:
+
+1. `U0-3` - 博士課程研究助成（個体同定） / `G2 / G3` / 主データ `ID 11`
+2. `U1-3` - 研究奨励金（手法比較） / `G1 / G4` / 主データ `ID 56`
+3. `U3-4` - 探索的若手研究助成（境界 proxy） / `G2 / G6` / 主データ `ID 13`
+4. `U8-4` - 共同研究助成（フェイルセーフ） / `G2 / G5` / 主データ `ID 6`
+5. `U13-4` - 研究助成（因果整合KPI） / `G1 / G4` / 主データ `ID 509`
+6. `U14-4` - 研究助成（カード統合） / `G1 / G3` / 主データ `ID 6`
+
+整合チェック（再実施）:
+
+- `RQ見出し=60件`（`### Ux-y`）を維持。
+- 判定内訳 `A/B/C=17/25/18` は不変。
+- 参照EEG ID集合（`6,11,13,16,19,49,56,65,509,676,696,719,735,783,842,859,2412`）は欠損 `0`。
+- 助成キー `G1-G6`（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）の参照整合を維持。
+
+## 今回の再検証ログ（2026-03-28 02:02 JST）
+
+- 作業開始時に `auto-startup` / `mind-upload` / `EEG-DATA` / `auto-research-funds` で `git pull --ff-only origin main` を実行し、全リポジトリを最新化しました。
+- `mind-upload/wiki/mind-upload-rq60-rq-by-rq-deep-dossiers.md` の `### Ux-y` 見出しを再計数し、`RQ_TOTAL=60`（欠損 `0` / 重複 `0`）を再確認しました。
+- `mind-upload/wiki/mind-upload-rq60-deep-evaluation-cards.md` を再計数し、判定内訳 `A/B/C=17/25/18` を維持していることを確認しました。
+- 本runは汎用横断要約を増やさず、`U0-4/U1-1/U3-3/U8-6/U12-4/U15-4` の6RQだけを深掘り対象として固定しました。
+
+| RQ | 判定 | 主データ（Dアンカー） | 第一/予備応募先 | 今回固定した深掘りポイント |
+|---|---|---|---|---|
+| U0-4 | B | `D02`（補助 `D10/D12`） | `G2 / G3` | 分岐/複製ケースの同一性主張を「観測一致」「介入一致」の二軸に固定し、片軸のみの合格を禁止する評価規約を明文化。 |
+| U1-1 | A | `D08`（補助 `D11/D19`） | `G1 / G4` | 逆問題の事前分布比較を、誤差最小だけでなく区間被覆率と手法順位一致率まで必須化し、再解析での反転を停止条件に設定。 |
+| U3-3 | B | `D03`（補助 `D04/D24`） | `G2 / G6` | 身体・環境結合を除いたときの性能低下を単一精度ではなく「統合条件との差分KPI」で定義し、EEG単独主張の上限を先に固定。 |
+| U8-6 | B | `D20`（補助 `D21/D22`） | `G2 / G5` | 週〜月運用の再学習頻度を、性能劣化率と安全余裕（停止介入率/回復時間）のトレードオフで最適化する運用手順を固定。 |
+| U12-4 | C | `D02`（補助 `D10/D12`） | `G2 / G6` | 技術評価KPIと人格帰属KPIの接続を `branch_id/consent_state/evidence_hash` 監査鎖で実装可能化し、法制度判断は外部依存として分離。 |
+| U15-4 | C | `D07`（補助 `D20/D21`） | `G2 / G6` | 停止条件・更新条件のガバナンスを監査イベント単位で定義し、EEGはリスク閾値の補助証跡に限定する境界を固定。 |
+
+- 参照ID（`6,11,13,16,29,39,49,56,509,676,696,1839,1972,2412,3419`）は `EEG-DATA/eeg_dataset_summary_ja.csv` の `ID/旧ID` で欠落 `0` を確認しました。
+- 助成キー `G1-G6`（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）の参照整合を再確認しました。
+- 提出時の正本参照は継続して `Dxx + DOI + データセット名 + access区分` を使用し、数値IDは探索補助とします。
+
+## 今回の再検証ログ（2026-03-28 07:02 JST）
+
+- 作業開始時に `auto-startup` / `mind-upload` / `EEG-DATA` / `auto-research-funds` の各 `main` で `git pull --ff-only origin main` を実行し、最新化してから再検証しました。
+- `mind-upload/wiki/mind-upload-rq60-rq-by-rq-deep-dossiers.md` の `### Ux-y` 見出しを再計数し、`RQ_TOTAL=60`（欠損 `0` / 重複 `0`）を再確認しました。
+- 判定内訳 `A/B/C=17/25/18` は不変で、`1RQ=1検証命題=1応募テーマ=1主データ` の運用を継続します。
+- 本runは汎用横断要約を増やさず、直近バッチ（`U0-4/U1-1/U3-3/U8-6/U12-4/U15-4`）と重複しない `U0-2/U1-4/U4-3/U7-1/U13-2/U14-5` の6RQを深掘り対象として固定しました。
+
+| RQ | 判定 | 主データ（Dアンカー） | 第一/予備応募先 | 今回固定した深掘りポイント |
+|---|---|---|---|---|
+| U0-2 | A | `D02`（補助 `D11/D23`） | `G2 / G3` | ms同期ずれを `offset/jitter` 分布で固定し、同一性判定で許容する時刻誤差上限を運用条件へ接続。 |
+| U1-4 | B | `D08`（補助 `D11/D19`） | `G1 / G4` | 逆問題で推定値のみ合格を禁止し、`後方分布公開` と `区間被覆率` を提出必須に固定。 |
+| U4-3 | B | `D05`（補助 `D08/D19`） | `G1 / G4` | active inference/DCM の理論予測を反事実誤差へ接続し、理論順位の反転条件を停止条件として先に宣言。 |
+| U7-1 | A | `D11`（補助 `D15/D23`） | `G1 / G3` | BIDS拡張で `clock offset/sampling drift/stimulus onset/QC fail code` を必須化し、欠落時は採択停止する監査運用を固定。 |
+| U13-2 | B | `D10`（補助 `D03/D09`） | `G1 / G4` | 模倣判定を `意味一致` と `因果一致` の二軸で評価し、片軸のみ高得点の過大主張を遮断。 |
+| U14-5 | B | `D01`（補助 `D08/D13`） | `G1 / G3` | 否定例レジストリを `failure_id/dataset_doi/split_hash/rerun_status` で固定し、再試行SLAを提出要件に組み込む。 |
+
+- 参照データの正本は継続して `Dxx + DOI + データセット名 + access区分` とし、数値IDは探索補助として扱います。
+- 助成キー `G1-G6`（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）の参照整合を再確認しました。
+
+## 今回の再検証ログ（2026-03-28 08:02 JST）
+
+- 作業開始前に `auto-startup` / `mind-upload` / `EEG-DATA` / `auto-research-funds` の `main` を pull してから再検証しました（`auto-startup` と `mind-upload` はローカル変更保護のため `--autostash` を使用）。
+- `mind-upload/wiki/mind-upload-rq60-rq-by-rq-deep-dossiers.md` の `### Ux-y` 見出しを再計数し、`RQ_TOTAL=60`（欠損 `0` / 重複 `0`）を再確認しました。
+- 判定内訳 `A/B/C=17/25/18` は不変で、`1RQ=1検証命題=1応募テーマ=1主データ` の深掘り運用を継続します。
+- 本runは汎用横断要約を増やさず、直近バッチと重複しにくい `U0-1/U1-2/U4-4/U8-2/U12-3/U15-4` の6RQを固定して深掘りします。
+
+| RQ | 判定 | 主データ（Dアンカー） | 第一/予備応募先 | 今回固定した深掘りポイント |
+|---|---|---|---|---|
+| U0-1 | A | `D02`（補助 `D11/D23`） | `G2 / G3` | 同一性判定を `観測一致` と `介入一致` の二軸ROCで固定し、片軸のみ成立の合格を禁止。 |
+| U1-2 | A | `D08`（補助 `D11/D19`） | `G1 / G4` | 導電率・電極欠損・ノイズ注入の3摂動で `区間被覆率` と `誤差増分` を同時監査し、不確実性伝播の採択条件を固定。 |
+| U4-4 | B | `D05`（補助 `D08/D19`） | `G1 / G4` | 反証閾値（`反事実誤差` `符号反転率`）を先に宣言し、条件別に閾値が揺れる場合は因果主張を降格する運用を固定。 |
+| U8-2 | B | `D20`（補助 `D01/D21`） | `G2 / G5` | 再較正頻度と安全余裕のトレードオフを `性能維持率/回復時間/停止介入率` で監査し、運用可能帯を先に明文化。 |
+| U12-3 | C | `D02`（補助 `D10/D12`） | `G2 / G6` | 心理的連続性proxyの監査ログ（`branch_id/continuity_score/evidence_hash`）を最低要件化し、人格判断は外部制度依存として分離。 |
+| U15-4 | C | `D07`（補助 `D20/D21`） | `G2 / G6` | 停止条件・更新条件・例外承認を監査イベント単位で規約化し、EEGは閾値補助証跡に限定する境界を固定。 |
+
+- 提出時の正本参照は継続して `Dxx + DOI + データセット名 + access区分` を使用し、数値IDは探索補助として扱います。
+- 助成キー `G1-G6`（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）の参照整合を再確認しました。
+
+## 今回の再検証ログ（2026-03-28 16:02 JST）
+
+本runでは、既存の `RQ60` マップを汎用要約へ戻さず、各課題を1件ずつ深掘りする方針を維持したまま再検証しました。
+
+更新したこと（RQ単位の深掘り固定キュー）:
+
+- `U0-4`: 分岐/複製ケースの同一個体判定を、生体同定精度と責任帰属の分離条件で固定。
+- `U1-1`: 逆問題の事前分布比較を、既知刺激位置に対する逆解誤差と被覆率の同時監査へ固定。
+- `U3-3`: 身体・環境ループ除去時の性能低下を、EEG単独境界の明示を含む比較課題として固定。
+- `U8-4`: 異常検知遅延とフェイルセーフ発動時間を、運用停止判断に直結するKPIとして固定。
+- `U14-1`: データ/コード/環境固定の最小追試パックを、否定例付き運用で提出可能な形へ固定。
+- `U15-4`: 停止条件/更新条件のガバナンスを、技術ログ連携可能な制度監査項目へ固定。
+
+整合チェック（機械再計数）:
+
+- `mind-upload/wiki/mind-upload-rq60-rq-by-rq-deep-dossiers.md` の `### Ux-y` 見出しを再計数し、`RQ_TOTAL=60`（欠損・重複 `0`）を確認。
+- `mind-upload/wiki/mind-upload-rq60-deep-evaluation-cards.md` の判定行を再計数し、`A/B/C=17/25/18` を確認。
+- 参照旧ID集合（`6,11,13,16,19,49,56,65,509,676,696,719,735,783,842,859,2412`）は `EEG-DATA/eeg_dataset_summary_ja.csv` の `旧ID` 列で欠損 `0/17`。
+- 助成キー `G1-G6`（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）の参照整合を維持。
+
+継続方針:
+
+- 汎用横断の浅い要約は増やさず、`1RQ=1検証命題=1応募テーマ=1主データ` を固定運用する。
+
+## 今回の深掘り実行パック（2026-03-28 17:04 JST, 2週間で初回結果まで）
+
+汎用横断の更新ではなく、前runと重複しにくい `6RQ` を固定し、`1RQ=1検証命題=1応募テーマ=1主データ` で深掘りします。
+
+| RQ | 選定理由（1件ずつ深掘りする理由） | 最初の実験KPI | 失敗条件（このrunでの停止条件） | 提出最低成果物 | 応募先（第一/予備） |
+|---|---|---|---|---|---|
+| U0-2 | ms同期と状態表現の対応を固定しないと、同一性判定が計測誤差に引きずられるため。 | `clock offset p95` `状態特徴崩れ率` `再同期後の一致率` | offsetが収束せず、再同期後も一致率が基準未達。 | Time synchronization audit report (offset/jitter distribution) | `G2 / G3` |
+| U1-3 | 逆解法間の乖離を先に抑えないと、後続RQの因果比較が不安定化するため。 | `手法順位一致率` `逆解誤差` `被覆率` | 手法順位の反転が継続し、被覆率が逸脱。 | Inverse problem reproduction report (error/uncertainty) | `G1 / G4` |
+| U4-3 | 反事実誤差と尤度差を同時に見ないと、理論比較が事後解釈へ流れやすいため。 | `PEHE` `予測尤度差` `符号一致率` | PEHEが上限超過し、符号一致率が不安定。 | Intervention protocol and rebuttal condition definition | `G1 / G4` |
+| U8-1 | 閉ループ遅延の安全域を先に定義しないと、運用KPIが固定できないため。 | `安定率` `回復時間` `停止介入率` | 安定率が許容域未満で回復時間が長期化。 | Closed loop safety KPI dashboard | `G2 / G5` |
+| U13-4 | 模倣スコア偏重を抑えるため、因果整合との二重閾値を先に固定する必要があるため。 | `意味一致率` `因果一致率` `乖離ケース率` | 意味一致高/因果一致低の乖離を分離できない。 | Imitation separation evaluation report (meaning/mechanism) | `G1 / G4` |
+| U14-5 | 否定例レジストリを更新しないと、再現失敗の再試行運用が属人化しやすいため。 | `failure再現率` `rerun完了率` `否定例公開率` | rerun未完了が滞留し、失敗分類が再現不能。 | Negative Example Registry First Edition (CSV+Operating Rules) | `G1 / G3` |
+
+実行順（本run固定）:
+
+1. `U0-2`
+2. `U1-3`
+3. `U4-3`
+4. `U8-1`
+5. `U13-4`
+6. `U14-5`
+
+## 今回の再検証ログ（2026-03-28 17:04 JST）
+
+本runでは、`mind-upload`/`EEG-DATA`/`auto-research-funds` の最新 `main` 反映後に、RQ単位の深掘り監査を再実行しました。
+
+整合チェック（再実施）:
+
+- `RQ見出し=60件`（`### Ux-y`）を維持。
+- 判定内訳 `A/B/C=17/25/18` は不変。
+- EEG参照運用ID集合（`6,11,13,16,19,49,56,65,509,676,696,719,735,783,842,859,2412`）は最新 `EEG-DATA/eeg_dataset_summary_ja.csv` の `旧ID` 列で欠損 `0`。
+- 応募キー `G1-G6`（`GR-2026-013`, `GR-2026-014`, `9Lx4dPK6a4k2gOb7`, `Drbm6vBRDJkn0NGJ`, `871pw3rLjNPKgqA0`, `46z9VPE4wnkrvEJR`）の参照整合を再確認。
+- 方針は継続して `1RQ=1検証命題=1応募テーマ=1主データ` を維持。

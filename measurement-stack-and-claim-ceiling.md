@@ -2,38 +2,39 @@
 
 > multimodal is not a synonym for ``seen everything''
 >
-> このページは GitHub Wiki 用に生成した学習ページです。公開ポータルは [mind-upload.com](https://mind-upload.com) 側で管理しています。
+> This learning page is generated for GitHub Wiki. The public portal is managed on [mind-upload.com](https://mind-upload.com).
 
-- 更新日: 2026-03-27 / 位置づけ: Technical / natural science only
+- Updated: 2026-03-29 / Role: Technical / natural science only
 
-## このページの役割
-This page is a wiki that fixes the ``upper claim limit for each measurement stack,'' which is often overlooked in WBE discussions. It's not enough to say that hidden state is important. Based on primary literature, we will explain what each of EEG/MEG/fMRI, spatial transcriptomics, Patch-seq, volume EM, same-brain functional connectomics, synaptic-density PET, mixed arousal proxy, local transmitter sensor, receptor atlas / PET, glia imaging, and human 1H-MRSI biochemical-similarity / 31P energetic-balance / deuterium metabolite-rate / ionic / thermal / myelin / clearance routes directly observes and what remains latent.
+## Role Of This Page
+This page is a wiki that fixes the ``upper claim limit for each measurement stack,'' which is often overlooked in WBE discussions. It's not enough to say that hidden state is important. Based on primary literature, we will explain what each of EEG/MEG/fMRI, spatial transcriptomics, Patch-seq, volume EM, diffusion-MRI tractography / structural connectome, same-brain functional connectomics, synaptic-density PET, mixed arousal proxy, local transmitter sensor, receptor atlas / PET, glia imaging, and human 1H-MRSI biochemical-similarity / 31P energetic-balance / 31P NAD-content mapping / 31P functional NAD-dynamics / deuterium metabolite-mapping / deuterium kinetic-rate / ionic / thermal / myelin / clearance routes directly observes and what remains latent.
 
-## 正確さの前提
+## Accuracy Notes
 The ``claim ceiling'' column below is not the conclusion declared by each paper. This is an operational inference drawn by this site from variables directly observed in primary literature and state variables that are still unobserved.
 
-## 公開ページへ戻る
+## Back To Public Pages
 - [Introduction to WBE](https://mind-upload.com/wbe_101.html)
 - [Verification platform](https://mind-upload.com/verification.html)
 - [technology roadmap](https://mind-upload.com/tech_roadmap.html)
 
-## 関連 Wiki
+## Related Wiki Pages
 - [Wiki: Why wiring diagrams alone are not enough](https://github.com/yasufumi-nakata/mind-upload/wiki/connectome-is-not-enough) - This is a page that first organizes which state variables will be omitted.
 - [Wiki: Homeostatic plasticity and maintenance state](https://github.com/yasufumi-nakata/mind-upload/wiki/homeostatic-plasticity-and-maintenance-state) - Dig deeper into missing variables from the long-term maintenance-state side.
 - [Wiki: Multimodal integration basics](https://github.com/yasufumi-nakata/mind-upload/wiki/multimodal-integration-basics) - Click here if you would like to take a closer look at the integrated audit of EEG/MEG/fMRI/invasive records.
 - [Wiki: From observation to estimation](https://github.com/yasufumi-nakata/mind-upload/wiki/observation-to-estimation) - This is an entry point to avoid confusing observed values ​​and latent state estimates.
 
-## いま分かっていること
+## What Is Currently Known
 - EEG/MEG/fMRI provides macroscopic proxies, but not directly for cell types, synaptic efficiency, neuromodulatory fields, and glial status.
 - In hemodynamic modalities, vascular transfer state such as baseline perfusion, CVR, and superficial/systemic contamination can also dominate amplitude differences.
 - Whole-brain spatial transcriptomics provides a major advance in cell-type taxonomy and spatial location, but the sufficiency of dynamic states is another matter.
 - Patch-seq and same-brain connectomics reduce degeneracy, but the sufficiency of whole-brain coverage and long-term maintenance-state remains.
+- A diffusion-MRI-derived human connectome is not one stable object; hub maps, laterality, and bundle recovery remain conditioned by acquisition scheme, endpoint assignment, graph construction, and uncertainty handling.
 - Local transmitter / glia imaging is effective for calibrating coarse proxies, but it does not directly provide whole-brain ground truth.
-- Human 1H-MRSI biochemical similarity, 31P energetic balance, deuterium metabolite / rate, ionic, thermal, myelin, and clearance routes reduce different latent-state error terms and should not be summarized as one direct path to maintenance-state completeness.
+- Human 1H-MRSI biochemical similarity, 31P energetic balance, deuterium metabolite-mapping / absolute-quantification routes, deuterium kinetic-rate imaging, ionic, thermal, myelin, and clearance routes reduce different latent-state error terms and should not be summarized as one direct path to maintenance-state completeness.
 - A real human proxy route may still calibrate only one bounded hidden-state family, so proxy class and operational maturity do not by themselves fix calibrator role.
 - Same-subject or same-brain wording can solve specimen identity while still leaving state continuity unresolved across time gaps, regime changes, and tissue transformation.
 
-## まだ分かっていないこと
+## What Is Still Unknown
 - It cannot yet be determined which stack combination will most efficiently reduce degeneracy for WBE.
 - The sufficient conditions for which latent state should be obtained in the same brain, whole brain, and long-term longitudinal study are not yet determined.
 - How to optimize the augmentation order between stacks can also vary depending on the task, species, and time constant.
@@ -42,7 +43,7 @@ The ``claim ceiling'' column below is not the conclusion declared by each paper.
 
 <h2>The shortest conclusion</h2>
 <p>
-The weakness of the current site is that even though it was possible to enumerate important hidden states, it did not highlight which measurement stack directly observes what and where it hits the claim limit. Based on the primary literature, EEG/MEG/fMRI strengthens macro state tracking, whole-brain spatial atlas strengthens cell-type and spatial arrangement, Patch-seq bridges cell-type and morpho-electric phenotype, volume EM strengthens structural scaffolding, same-brain functional connectomics strengthens local conditional prediction, and local transmitter/astrocyte imaging strengthens coarse proxy calibration. However,<strong>no stack alone provides state-complete reconstruction</strong>. Therefore, on this site, we clearly specify the claim ceiling for each measurement stack, and prohibit expressions that exceed that.
+The weakness of the current site is that even though it was possible to enumerate important hidden states, it did not highlight which measurement stack directly observes what and where it hits the claim limit. Based on the primary literature, EEG/MEG/fMRI strengthens macro state tracking, whole-brain spatial atlas strengthens cell-type and spatial arrangement, Patch-seq bridges cell-type and morpho-electric phenotype, volume EM strengthens structural scaffolding, diffusion-MRI tractography strengthens living-human macro pathway priors, same-brain functional connectomics strengthens local conditional prediction, and local transmitter/astrocyte imaging strengthens coarse proxy calibration. However,<strong>no stack alone provides state-complete reconstruction</strong>. Therefore, on this site, we clearly specify the claim ceiling for each measurement stack, and prohibit expressions that exceed that.
 </p>
 
 <strong>Scope of this page</strong>
@@ -52,7 +53,7 @@ Philosophy, legal systems, and individuality are not covered here. What we are d
 
 <h2>Weaknesses to be explored in depth</h2>
 <p>
-Conventional public pages already knew that connectome alone was not enough, maintenance-state remained, and comparisons should be made using augmentation/ablation. However, this alone leaves room for readers to overinterpret when they see the words <strong>multimodal</strong>, <strong>atlas</strong>, and <strong>same-brain</strong>, saying, ``I see pretty much everything.'' The weakness is that the discussion of<strong>state variables</strong> and<strong>measurement stack</strong>s have not yet been fully integrated.
+Conventional public pages already knew that connectome alone was not enough, maintenance-state remained, and comparisons should be made using augmentation/ablation. However, this alone leaves room for readers to overinterpret when they see the words <strong>multimodal</strong>, <strong>atlas</strong>, <strong>connectome</strong>, and <strong>same-brain</strong>, saying, ``I see pretty much everything.'' The weakness is that the discussion of<strong>state variables</strong> and<strong>measurement stack</strong>s have not yet been fully integrated.
 </p>
 <p>
 Therefore, on this page, we will integrate the direct observables of each stack, what can be said a little more strongly, what will still remain in latent state, and the <strong>claim ceiling</strong> allowed by this site into one table.
@@ -117,6 +118,13 @@ The last column of the table below is not a summary of each paper, but the opera
 <td>Like MICrONS, local circuits can further strengthen structure-function links, state-dependent response prediction, and cell-type dependent wiring rules. </td>
 <td>Whole-brain coverage, whole-state generalization, sufficiency of current synaptic efficacy, homeostatic controller, and glial/metabolic maintenance-state remain. </td>
 <td><strong>Up to local conditional prediction and local functional twin</strong>. We do not promote whole-brain WBE or state-complete reconstruction. </td>
+</tr>
+<tr>
+<td><strong>diffusion MRI tractography / structural connectome</strong></td>
+<td>Diffusion-weighted signal plus model-derived local orientation estimates; bundle, endpoint, and parcel-graph claims appear only after tracking, endpoint assignment, and graph construction.</td>
+<td>Macro white-matter pathway priors, named bundle hypotheses, and protocol-scoped parcel-connectivity comparisons can be strengthened when acquisition, endpoint policy, and graph-construction route are disclosed.</td>
+<td>Synapse identity, direction, current weight, cortical endpoint completeness, stable hub / laterality metrics independent of filtering or parcellation, and protocol-invariant graph meaning remain unresolved; uncertainty and ex vivo calibration still sit downstream.</td>
+<td><strong>Up to an acquisition-, endpoint-, graph-, and calibration-conditioned macro pathway prior</strong>. We do not read it as an edge-complete human connectome or one stable graph by default.</td>
 </tr>
 <tr>
 <td><strong>SV2A PET / synaptic-density PET</strong></td>
@@ -228,7 +236,48 @@ Another weakness that remained on this page was that <strong>volume EM</strong>,
 On this site, a destructive ultrastructure result is read first as a <strong>structural scaffold</strong> or <strong>local ex vivo scaffold</strong> unless it also discloses preservation route, live-to-fix window, registration scope, section-loss / alignment risk, segmentation / proofreading status, and omitted live-state families. That disclosure bundle is formalized in <a href="https://mind-upload.com/verification.html#destructive-structure-card">Verification: Destructive-Structure Route Card</a>.
 </p>
 
-<h3>4.6. EEG / MEG still face a visibility / inverse / validation wall</h3>
+<h3>4.6. Human diffusion MRI tractography is a route-conditioned macro pathway prior, not one stable graph</h3>
+<p>
+Another weakness that remained on this page was that <strong>connectome</strong>, <strong>dMRI</strong>, or <strong>tractography graph</strong> could still be overread as if a living-human structural stack already produced one stable object. That is too weak. <a href="https://doi.org/10.1073/pnas.1418198112" target="_blank">Reveley et al. (2015)</a> showed that superficial white matter can impede detection of long-range cortical connections, and <a href="https://doi.org/10.1002/hbm.23936" target="_blank">Schilling et al. (2018)</a> showed that tractography endpoints remain biased toward gyral crowns across algorithms and diffusion models. The newer literature then shows that even after tracking, the graph itself still moves. <a href="https://doi.org/10.1162/netn_a_00324" target="_blank">Gajwani et al. (2023)</a> showed across <strong>40 pipelines</strong> and <strong>44</strong> group-representative reconstructions that hub location is highly variable, and <a href="https://doi.org/10.1016/j.neuroimage.2024.120904" target="_blank">He et al. (2024)</a> showed that tractogram filtering can significantly change connectome laterality. Upstream of that, <a href="https://doi.org/10.1016/j.mri.2025.110424" target="_blank">McMaster et al. (2025)</a> showed that voxel-size variance changes the resulting connectome and recommended harmonized resampling, while <a href="https://doi.org/10.3389/fnimg.2026.1670604" target="_blank">Bramati et al. (2026)</a> showed on the same <strong>3 T</strong> scanner with uniform processing that common diffusion-sampling schemes can still shift voxel-wise metrics and tractography outputs. Downstream, <a href="https://doi.org/10.1016/j.media.2025.103580" target="_blank">Manzano-Patrón et al. (2025)</a> showed that fibre-orientation uncertainty can be propagated into tractography rather than hidden, and <a href="https://doi.org/10.1016/j.media.2025.103498" target="_blank">Zhu et al. (2025)</a> showed that MRI plus microscopy can improve reconstruction in a hybrid calibration setting. What follows directly is that <strong>a diffusion-MRI-derived human connectome is not one stable graph by default</strong>; it is an <strong>acquisition-, endpoint-, graph-construction-, and calibration-conditioned estimate</strong>.
+</p>
+<table>
+<thead>
+<tr>
+<th>Wall</th>
+<th>What the primary literature now supports</th>
+<th>Site rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Endpoint / surface-assignment wall</strong></td>
+<td>Long-range cortical endpoints can still be hidden by superficial white matter or over-assigned toward gyral crowns, so cortical edge coverage is not a direct observable of the diffusion signal.</td>
+<td>Do not read a tractography endpoint map as cortical edge completeness without naming the surface-assignment route and remaining endpoint-limited territory.</td>
+</tr>
+<tr>
+<td><strong>Graph-construction wall</strong></td>
+<td>Hub topology, laterality, and other parcel-graph metrics can move across plausible filtering, weighting, thresholding, or group-reconstruction choices.</td>
+<td>Do not read a tractography graph metric as anatomy by default; disclose the graph-construction route and whether the result survives plausible pipeline variation.</td>
+</tr>
+<tr>
+<td><strong>Acquisition / harmonization wall</strong></td>
+<td>Voxel resolution and q-space sampling scheme can systematically move connectome estimates even before endpoint policy and graph construction are interpreted.</td>
+<td>Do not compare headline tractography results across scanners, voxel sizes, or sampling schemes without an explicit harmonization route and a statement of whether the result is protocol-scoped.</td>
+</tr>
+<tr>
+<td><strong>Uncertainty / calibration wall</strong></td>
+<td>Posterior uncertainty can be mapped rather than hidden, and ex vivo MRI-microscopy fusion can improve reconstruction, but neither step turns living-human tractography into a finished connectome.</td>
+<td>Do not treat uncertainty-aware tractography or hybrid calibration as edge-complete human connectome recovery; they are narrower improvements on named error terms.</td>
+</tr>
+</tbody>
+</table>
+
+<strong>Operating rule for diffusion-MRI tractography</strong>
+<p>
+On this site, a living-human tractography result is read first as a <strong>macro pathway prior</strong> or <strong>bundle-level hypothesis route</strong> unless it also discloses acquisition / harmonization, cortical endpoint assignment, parcel-graph construction, stability under plausible pipelines, and how uncertainty or external calibration was handled. That disclosure bundle is aligned here with the deeper <a href="https://github.com/yasufumi-nakata/mind-upload/wiki/connectome-is-not-enough#tractography-route-card">tractography route card</a>.
+</p>
+
+<h3>4.7. EEG / MEG still face a visibility / inverse / validation wall</h3>
 <p>
 Another weakness that remained on this page was that <strong>source-localized</strong>, <strong>deep-source detectable</strong>, or <strong>intracranially validated</strong> could still be overread as if non-invasive field recordings had already crossed from macro observables into general internal-state recovery. That is too weak. Before any inverse solver runs, there is already a <strong>field-formation wall</strong>. <a href="https://doi.org/10.1007/s10548-010-0154-x" target="_blank">Ahlfors et al. (2010)</a> quantified source-orientation sensitivity with realistic tissue boundaries and found that the median ratio between the least and most sensitive orientations was <strong>0.63 for EEG</strong> but only <strong>0.06 for MEG</strong>. <a href="https://doi.org/10.1002/hbm.20851" target="_blank">Ahlfors et al. (2010)</a> then showed that extended and distributed sources can cancel substantially at the surface. <a href="https://doi.org/10.1002/hbm.20571" target="_blank">Goldenholz et al. (2009)</a> showed that source extent and anatomy strongly change detectability, with mesial temporal source patches of about <strong>3 cm<sup>2</sup></strong> versus <strong>8 cm<sup>2</sup></strong> differing by roughly <strong>10 dB</strong> in SNR. <a href="https://doi.org/10.1002/hbm.25272" target="_blank">Piastra et al. (2021)</a> further showed that ignoring the <strong>CSF compartment</strong> overestimates EEG SNR and that cortical / subcortical sensitivity depends jointly on depth and orientation. Only after that upstream filter do benchmark papers become readable. <a href="https://doi.org/10.1038/s41597-020-0467-x" target="_blank">Mikulan et al. (2020)</a> created the first open human ground-truth benchmark by combining <strong>256-channel HD-EEG</strong> with precisely known intracerebral stimulation sites, but they also stated explicitly that stimulation artifacts are <strong>non-physiological</strong> and that spatial sampling remains anatomically clustered. <a href="https://doi.org/10.1093/braincomms/fcad023" target="_blank">Unnwongse et al. (2023)</a> then evaluated <strong>3,619</strong> known stimulation locations in <strong>11 patients</strong> with simultaneous SEEG and scalp EEG and found mean localization errors ranging from <strong>10.3 to 26 mm</strong>, worsening with source depth and lower skull conductivity. <a href="https://doi.org/10.1016/j.jneumeth.2024.110193" target="_blank">Zauli et al. (2024)</a> showed that hidden interictal discharges not visible on single-trial scalp HD-EEG can be uncovered with simultaneous SEEG-triggered averaging, but the resulting ESI still remained <strong>method- and parameter-dependent</strong> with localization accuracy of only about <strong>2 cm</strong>. <a href="https://doi.org/10.1111/epi.18552" target="_blank">Hao et al. (2025)</a> reported that simultaneous HD-EEG/SEEG ictal ESI localizes better than interictal ESI, yet still at <strong>14.07 ± 4.62 mm</strong> versus <strong>17.38 ± 4.16 mm</strong>, with accuracy strongly influenced by source depth and spike power. Finally, <a href="https://doi.org/10.1038/s41467-019-08665-5" target="_blank">Pizzo et al. (2019)</a> showed that MEG can detect direct hippocampal or amygdalar contributions under simultaneous intracranial validation, but only after blind source separation because the deep contribution reaching the surface was <strong>small but significant</strong> rather than dominating the sensor signal. What follows directly is that <strong>EEG / MEG can gain conditional access to some deeper generators, but they still do not collapse field formation, the inverse problem, or general deep-state observability</strong>.
 </p>
@@ -352,12 +401,36 @@ Another weakness that remained on this page was that it separated generic measur
 <td><strong>Macro 31P energetic-balance proxy</strong>. It does not become branch-local mitochondrial ground truth.</td>
 </tr>
 <tr>
-<td><strong>Human deuterium metabolite / rate imaging</strong><br>Li et al. (2025); Karkouri et al. (2026)</td>
-<td><strong>Macro deuterium metabolite / kinetic-rate proxy</strong></td>
-<td>Specialized 7 T deuterium imaging with custom hardware or advanced modeling; current human evidence remains small-cohort and high-burden.</td>
-<td>Bounded deuterium metabolite / energetic-rate proxy.</td>
+<td><strong>Human 31P NAD-content mapping route</strong><br>Guo et al. (2024)</td>
+<td><strong>Macro 31P NAD-content map proxy</strong></td>
+<td>Specialized 7 T whole-brain route with subspace-based denoising, low-concentration spectral fitting, and long acquisition burden.</td>
+<td>Bounded whole-brain NAD-content map proxy.</td>
+<td>Task-evoked local NAD dynamics, branch-local mitochondrial residence, whole-brain moment-to-moment redox control, and task-general controller identity.</td>
+<td><strong>Macro 31P NAD-content map proxy</strong>. It does not become localized functional dynamics or branch-local mitochondrial ground truth.</td>
+</tr>
+<tr>
+<td><strong>Human 31P functional NAD-dynamics route</strong><br>Kaiser et al. (2026)</td>
+<td><strong>Localized functional 31P NAD-dynamics proxy</strong></td>
+<td>Specialized 7 T task fMRS with prior fMRI localization and one occipital voxel rather than a whole-brain map.</td>
+<td>Bounded task-locked local NAD-dynamics proxy.</td>
+<td>Whole-brain NAD-content mapping, task-general energetic-controller identity, branch-local mitochondrial residence, and whole-brain moment-to-moment redox control.</td>
+<td><strong>Localized functional 31P NAD-dynamics proxy</strong>. It does not become a whole-brain energetic map or branch-local mitochondrial ground truth.</td>
+</tr>
+<tr>
+<td><strong>Human deuterium metabolite-mapping / absolute-quantification route</strong><br>Karkouri et al. (2026)</td>
+<td><strong>Macro deuterium metabolite-mapping / absolute-quantification proxy</strong></td>
+<td>Specialized 7 T deuterium imaging with dedicated hardware and calibrated absolute-quantification pipeline; current human evidence remains limited-cohort and high-burden.</td>
+<td>Bounded deuterium metabolite-mapping proxy.</td>
+<td>Glucose-transport or metabolic-rate terms unless an explicit kinetic model is added, plus which dendritic branch lacks ATP reserve, where mitochondria are parked, which compartment is energetically fragile right now, and which fission / fusion state is active.</td>
+<td><strong>Macro deuterium metabolite-mapping / absolute-quantification proxy</strong>. It does not become branch-local mitochondrial ground truth or kinetic-rate truth by default.</td>
+</tr>
+<tr>
+<td><strong>Human deuterium kinetic-rate imaging</strong><br>Li et al. (2025)</td>
+<td><strong>Model-conditioned macro deuterium kinetic-rate proxy</strong></td>
+<td>Specialized 7 T dynamic DMRSI with custom hardware, blood-input acquisition, and explicit kinetic model; current human evidence remains very small-cohort and high-burden.</td>
+<td>Bounded deuterium kinetic-rate proxy.</td>
 <td>Which dendritic branch lacks ATP reserve, where mitochondria are parked, which compartment is energetically fragile right now, and which fission / fusion state is active.</td>
-<td><strong>Macro deuterium metabolite / rate proxy</strong>. It does not become branch-local mitochondrial ground truth.</td>
+<td><strong>Model-conditioned macro deuterium kinetic-rate proxy</strong>. It does not become branch-local mitochondrial ground truth or one generic deuterium map.</td>
 </tr>
 <tr>
 <td><strong>Human sodium MRI / ionic proxy</strong><br>Qian et al. (2012); Qian et al. (2025)</td>
@@ -420,17 +493,17 @@ Another weakness that remained on this page was that it separated generic measur
 
 <strong>Proxy class, operational maturity, and calibrator role have to be logged separately</strong>
 <p>
-The key operational criticism is that a route can be real without being broad. <a href="https://doi.org/10.1523/JNEUROSCI.1750-23.2024" target="_blank">Johansen et al. (2024)</a> built an atlas from <strong>33 healthy participants</strong> calibrated against postmortem autoradiography, but that still calibrates a <strong>synaptic-density prior</strong> rather than task-time synaptic efficacy. <a href="https://doi.org/10.1038/s41467-025-66124-w" target="_blank">Lucchetti et al. (2025)</a> derived a <strong>five-metabolite similarity scaffold</strong> from <strong>51 healthy adolescents</strong> with an <strong>independent replication sample of 13</strong>, but that still calibrates a <strong>biochemical organization scaffold</strong> rather than an energetic controller. <a href="https://doi.org/10.1002/nbm.3384" target="_blank">Ren et al. (2015)</a> measured <strong>ATP synthesis, phosphorus metabolites, and pH</strong> in <strong>12 healthy participants</strong>, which calibrates only a <strong>bounded energetic-balance proxy</strong>. <a href="https://doi.org/10.1093/pnasnexus/pgaf072" target="_blank">Li et al. (2025)</a> and <a href="https://doi.org/10.1002/mrm.70308" target="_blank">Karkouri et al. (2026)</a> reported deuterium metabolite / rate maps at <strong>7 T</strong> with small cohorts and high acquisition-model burden, which is real but still calibrates only a <strong>bounded deuterium energetic-rate proxy</strong>. <a href="https://doi.org/10.1002/mrm.29998" target="_blank">Baadsvik et al. (2024)</a> showed myelin-bilayer mapping in <strong>two healthy volunteers</strong> on specialized hardware, while <a href="https://doi.org/10.1038/s41593-025-02073-3" target="_blank">Hirschler et al. (2025)</a> and <a href="https://doi.org/10.1038/s41467-026-68374-8" target="_blank">Dagum et al. (2026)</a> constrain <strong>support-state</strong> rather than cell-specific maintenance control. Therefore, this page now treats <strong>proxy class</strong>, <strong>operational maturity</strong>, and <strong>safe calibrator role</strong> as separate metadata that all have to be stated before claim ceilings are interpreted.
+The key operational criticism is that a route can be real without being broad. <a href="https://doi.org/10.1523/JNEUROSCI.1750-23.2024" target="_blank">Johansen et al. (2024)</a> built an atlas from <strong>33 healthy participants</strong> calibrated against postmortem autoradiography, but that still calibrates a <strong>synaptic-density prior</strong> rather than task-time synaptic efficacy. <a href="https://doi.org/10.1038/s41467-025-66124-w" target="_blank">Lucchetti et al. (2025)</a> derived a <strong>five-metabolite similarity scaffold</strong> from <strong>51 healthy adolescents</strong> with an <strong>independent replication sample of 13</strong>, but that still calibrates a <strong>biochemical organization scaffold</strong> rather than an energetic controller. <a href="https://doi.org/10.1002/nbm.3384" target="_blank">Ren et al. (2015)</a> measured <strong>ATP synthesis, phosphorus metabolites, and pH</strong> in <strong>12 healthy participants</strong>, which calibrates only a <strong>bounded energetic-balance proxy</strong>. <a href="https://doi.org/10.3389/fnins.2024.1389111" target="_blank">Guo et al. (2024)</a> reported a <strong>whole-brain NAD-content map</strong> at <strong>7 T</strong> under subspace denoising and long acquisitions, while <a href="https://doi.org/10.1177/0271678X261415784" target="_blank">Kaiser et al. (2026)</a> reported a <strong>task-evoked local NAD<sup>+</sup> route</strong> in a functionally localized occipital voxel of <strong>25 healthy volunteers</strong>. Those are real 31P routes, but they still calibrate only a <strong>bounded whole-brain NAD-content map</strong> or a <strong>bounded task-locked local NAD-dynamics proxy</strong>. <a href="https://doi.org/10.1002/mrm.70308" target="_blank">Karkouri et al. (2026)</a> reported <strong>absolute deuterated metabolite maps</strong> at <strong>7 T</strong> with a dedicated calibration pipeline, while <a href="https://doi.org/10.1093/pnasnexus/pgaf072" target="_blank">Li et al. (2025)</a> reported <strong>deuterium kinetic-rate maps</strong> under blood-input and explicit kinetic modeling in a <strong>five-participant</strong> cohort. Those are real routes, but they still calibrate only <strong>bounded deuterium metabolite-mapping</strong> or <strong>bounded deuterium kinetic-rate</strong> proxies. <a href="https://doi.org/10.1002/mrm.29998" target="_blank">Baadsvik et al. (2024)</a> showed myelin-bilayer mapping in <strong>two healthy volunteers</strong> on specialized hardware, while <a href="https://doi.org/10.1038/s41593-025-02073-3" target="_blank">Hirschler et al. (2025)</a> and <a href="https://doi.org/10.1038/s41467-026-68374-8" target="_blank">Dagum et al. (2026)</a> constrain <strong>support-state</strong> rather than cell-specific maintenance control. Therefore, this page now treats <strong>proxy class</strong>, <strong>operational maturity</strong>, and <strong>safe calibrator role</strong> as separate metadata that all have to be stated before claim ceilings are interpreted.
 </p>
 
 <strong>Spectroscopy rows also split by quantity type and model burden</strong>
 <p>
-The spectroscopy rows cannot be read as one proxy family. <a href="https://doi.org/10.1038/s41467-025-66124-w" target="_blank">Lucchetti et al. (2025)</a> constrained <strong>parcel-level correlation structure</strong> across five metabolites, <a href="https://doi.org/10.1002/nbm.3384" target="_blank">Ren et al. (2015)</a> constrained <strong>ATP synthesis / phosphorus-metabolite balance / pH</strong>, and <a href="https://doi.org/10.1093/pnasnexus/pgaf072" target="_blank">Li et al. (2025)</a> plus <a href="https://doi.org/10.1002/mrm.70308" target="_blank">Karkouri et al. (2026)</a> constrained <strong>deuterated metabolite concentrations and kinetic rates</strong>. Even within <sup>1</sup>H-MRSI mapping, <a href="https://doi.org/10.1002/brb3.1852" target="_blank">Bhogal et al. (2020)</a>, <a href="https://doi.org/10.1016/j.neuroimage.2022.119574" target="_blank">Wright et al. (2022)</a>, <a href="https://doi.org/10.1148/radiol.232401" target="_blank">Baboli et al. (2024)</a>, and <a href="https://doi.org/10.1109/TBME.2025.3572448" target="_blank">Guo et al. (2025)</a> show that lipid suppression, tissue-fraction correction, water / relaxation modeling, ghosting, aliasing, and low-SNR handling materially shape the inferred maps. Therefore, this site does not allow ``human spectroscopy evidence'' as a single proxy label. The quantity type, cohort burden, hardware burden, and model burden all have to be named before the claim ceiling is read.
+The spectroscopy rows cannot be read as one proxy family. <a href="https://doi.org/10.1038/s41467-025-66124-w" target="_blank">Lucchetti et al. (2025)</a> constrained <strong>parcel-level correlation structure</strong> across five metabolites, <a href="https://doi.org/10.1002/nbm.3384" target="_blank">Ren et al. (2015)</a> constrained <strong>ATP synthesis / phosphorus-metabolite balance / pH</strong>, <a href="https://doi.org/10.3389/fnins.2024.1389111" target="_blank">Guo et al. (2024)</a> constrained <strong>whole-brain intracellular NAD content</strong>, <a href="https://doi.org/10.1177/0271678X261415784" target="_blank">Kaiser et al. (2026)</a> constrained <strong>task-evoked local NAD<sup>+</sup> dynamics</strong>, and <a href="https://doi.org/10.1093/pnasnexus/pgaf072" target="_blank">Li et al. (2025)</a> plus <a href="https://doi.org/10.1002/mrm.70308" target="_blank">Karkouri et al. (2026)</a> constrained <strong>deuterated metabolite concentrations and kinetic rates</strong>. Even within <sup>1</sup>H-MRSI mapping, <a href="https://doi.org/10.1002/brb3.1852" target="_blank">Bhogal et al. (2020)</a>, <a href="https://doi.org/10.1016/j.neuroimage.2022.119574" target="_blank">Wright et al. (2022)</a>, <a href="https://doi.org/10.1148/radiol.232401" target="_blank">Baboli et al. (2024)</a>, and <a href="https://doi.org/10.1109/TBME.2025.3572448" target="_blank">Guo et al. (2025)</a> show that lipid suppression, tissue-fraction correction, water / relaxation modeling, ghosting, aliasing, and low-SNR handling materially shape the inferred maps. Therefore, this site does not allow ``human spectroscopy evidence'' as a single proxy label. The quantity type, cohort burden, hardware burden, and model burden all have to be named before the claim ceiling is read.
 </p>
 
 <strong>Site rule for human proxy classes</strong>
 <p>
-On this site, human-side summaries must name the <strong>proxy class</strong> explicitly. ``Human evidence exists'' is too coarse. The summary has to tell the reader whether the result is a <strong>local structural scaffold</strong>, <strong>regional synaptic-density proxy</strong>, <strong>macro 1H-MRSI biochemical similarity scaffold</strong>, <strong>macro 31P energetic-balance proxy</strong>, <strong>macro deuterium metabolite / rate proxy</strong>, <strong>perturbation-conditioned maintenance / state-gated perturbation proxy</strong>, <strong>quantity-defined macro ionic / thermal / myelin proxy family</strong>, or <strong>macro support-state proxy</strong>. When the route is still specialized, model-dependent, or small-cohort, that maturity limit must be stated alongside the proxy class. And when the route calibrates only one bounded hidden-state family, that <strong>calibrator role</strong> must be written explicitly rather than inherited from the modality label.
+On this site, human-side summaries must name the <strong>proxy class</strong> explicitly. ``Human evidence exists'' is too coarse. The summary has to tell the reader whether the result is a <strong>local structural scaffold</strong>, <strong>regional synaptic-density proxy</strong>, <strong>macro 1H-MRSI biochemical similarity scaffold</strong>, <strong>macro 31P energetic-balance proxy</strong>, <strong>macro 31P NAD-content map proxy</strong>, <strong>localized functional 31P NAD-dynamics proxy</strong>, <strong>macro deuterium metabolite-mapping / absolute-quantification proxy</strong>, <strong>macro deuterium kinetic-rate proxy</strong>, <strong>perturbation-conditioned maintenance / state-gated perturbation proxy</strong>, <strong>quantity-defined macro ionic / thermal / myelin proxy family</strong>, or <strong>macro support-state proxy</strong>. When the route is still specialized, model-dependent, or small-cohort, that maturity limit must be stated alongside the proxy class. And when the route calibrates only one bounded hidden-state family, that <strong>calibrator role</strong> must be written explicitly rather than inherited from the modality label.
 </p>
 
 <strong>Same-subject still does not solve the bridge by itself</strong>
@@ -590,8 +663,18 @@ This site now treats <strong>proxy-rich human evidence</strong> as a real advanc
 <li>Wei, H., Jafarian, A., Zeidman, P., Litvak, V., Razi, A., Garrido, M., Friston, K., &amp; Daunizeau, J. (2020). Bayesian fusion and multimodal DCM for EEG and fMRI. <em>NeuroImage</em>, 211, 116595. <a href="https://doi.org/10.1016/j.neuroimage.2020.116595" target="_blank">doi:10.1016/j.neuroimage.2020.116595</a></li>
 <li>Vafaii, H., Mandino, F., Desrosiers-Grégoire, G., et al. (2024). Multimodal measures of spontaneous brain activity reveal both common and divergent patterns of cortical functional organization. <em>Nature Communications</em>. <a href="https://doi.org/10.1038/s41467-023-44363-z" target="_blank">doi:10.1038/s41467-023-44363-z</a></li>
 <li>Chen, J. E., Lewis, L. D., Coursey, S. E., Catana, C., Polimeni, J. R., Fan, J., Droppa, K. S., Patel, R., Wey, H.-Y., Chang, C., Manoach, D. S., Price, J. C., Sander, C. Y., &amp; Rosen, B. R. (2025). Simultaneous EEG-PET-MRI identifies temporally coupled and spatially structured brain dynamics across wakefulness and NREM sleep. <em>Nature Communications</em>. <a href="https://doi.org/10.1038/s41467-025-64414-x" target="_blank">doi:10.1038/s41467-025-64414-x</a></li>
+<li>Reveley, C., Seth, A. K., Pierpaoli, C., Silva, A. C., Yu, D., Saunders, R. C., Leopold, D. A., &amp; Ye, F. Q. (2015). Superficial white matter fiber systems impede detection of long-range cortical connections in diffusion MR tractography. <em>Proceedings of the National Academy of Sciences of the United States of America</em>, 112(21), E2820-E2828. <a href="https://doi.org/10.1073/pnas.1418198112" target="_blank">doi:10.1073/pnas.1418198112</a></li>
+<li>Schilling, K. G., Gao, Y., Janve, V., Stepniewska, I., Landman, B. A., &amp; Anderson, A. W. (2018). Confirmation of a gyral bias in diffusion MRI fiber tractography. <em>Human Brain Mapping</em>, 39(3), 1449-1466. <a href="https://doi.org/10.1002/hbm.23936" target="_blank">doi:10.1002/hbm.23936</a></li>
+<li>Gajwani, M., Oldham, S., Pang, J. C., Arnatkevičiūtė, A., Tiego, J., Bellgrove, M. A., &amp; Fornito, A. (2023). Can hubs of the human connectome be identified consistently with diffusion MRI? <em>Network Neuroscience</em>, 7(4), 1326-1350. <a href="https://doi.org/10.1162/netn_a_00324" target="_blank">doi:10.1162/netn_a_00324</a></li>
+<li>He, Y., Hong, Y., Wu, Y., et al. (2024). Spherical-deconvolution informed filtering of tractograms changes laterality of structural connectome. <em>NeuroImage</em>, 303, 120904. <a href="https://doi.org/10.1016/j.neuroimage.2024.120904" target="_blank">doi:10.1016/j.neuroimage.2024.120904</a></li>
+<li>McMaster, E. M., Newlin, N. R., Rudravaram, G., et al. (2025). Harmonized connectome resampling for variance in voxel sizes. <em>Magnetic Resonance Imaging</em>, 121, 110424. <a href="https://doi.org/10.1016/j.mri.2025.110424" target="_blank">doi:10.1016/j.mri.2025.110424</a></li>
+<li>Bramati, I. B., Szczupak, D., Carneiro Monteiro, M., Meireles, F., Menezes Guimarães, D., Dean, R. J., Paul, L. K., &amp; Tovar-Moll, F. (2026). Diffusion MRI sampling schemes bias diffusion metrics and tractography. <em>Frontiers in Neuroimaging</em>, 5, 1670604. <a href="https://doi.org/10.3389/fnimg.2026.1670604" target="_blank">doi:10.3389/fnimg.2026.1670604</a></li>
+<li>Manzano-Patrón, J. P., Deistler, M., Schröder, C., et al. (2025). Uncertainty mapping and probabilistic tractography using Simulation-based Inference in diffusion MRI: A comparison with classical Bayes. <em>Medical Image Analysis</em>, 103, 103580. <a href="https://doi.org/10.1016/j.media.2025.103580" target="_blank">doi:10.1016/j.media.2025.103580</a></li>
+<li>Zhu, S., Huszar, I. N., Cottaar, M., et al. (2025). Imaging the structural connectome with hybrid MRI-microscopy tractography. <em>Medical Image Analysis</em>, 102, 103498. <a href="https://doi.org/10.1016/j.media.2025.103498" target="_blank">doi:10.1016/j.media.2025.103498</a></li>
 <li>Lucchetti, F., C&eacute;l&eacute;reau, E., Steullet, P., et al. (2025). Constructing the human brain metabolic connectome with MR spectroscopic imaging reveals cerebral biochemical organization. <em>Nature Communications</em>, 16, 11344. <a href="https://doi.org/10.1038/s41467-025-66124-w" target="_blank">doi:10.1038/s41467-025-66124-w</a></li>
 <li>Ren, J., Sherry, A. D., &amp; Malloy, C. R. (2015). <sup>31</sup>P-MRS of healthy human brain: ATP synthesis, metabolite concentrations, pH, and T1 relaxation times. <em>NMR in Biomedicine</em>, 28(11), 1455-1462. <a href="https://doi.org/10.1002/nbm.3384" target="_blank">doi:10.1002/nbm.3384</a></li>
+<li>Guo, R., Yang, S., Wiesner, H. M., Li, Y., Zhao, Y., Liang, Z.-P., Chen, W., &amp; Zhu, X.-H. (2024). Mapping intracellular NAD content in entire human brain using phosphorus-31 MR spectroscopic imaging at 7 Tesla. <em>Frontiers in Neuroscience</em>, 18, 1389111. <a href="https://doi.org/10.3389/fnins.2024.1389111" target="_blank">doi:10.3389/fnins.2024.1389111</a></li>
+<li>Kaiser, A., Vind, F. A., Duarte, J. M. N., Jelescu, I., Lin, Y., Yu, X., Widmaier, M., Wenz, D., &amp; Xin, L. (2026). Ultra-high field <sup>31</sup>P functional magnetic resonance spectroscopy reveals NAD<sup>+</sup> dynamics in brain energy metabolism during visual stimulation. <em>Journal of Cerebral Blood Flow &amp; Metabolism</em>. <a href="https://doi.org/10.1177/0271678X261415784" target="_blank">doi:10.1177/0271678X261415784</a></li>
 <li>Bhogal, A. A., Broeders, T. A. A., Morsinkhof, L., et al. (2020). Lipid-suppressed and tissue-fraction corrected metabolic distributions in human central brain structures using 2D <sup>1</sup>H magnetic resonance spectroscopic imaging at 7 T. <em>Brain and Behavior</em>, 10(10), e01852. <a href="https://doi.org/10.1002/brb3.1852" target="_blank">doi:10.1002/brb3.1852</a></li>
 <li>Wright, A. M., Murali-Manohar, S., &amp; Henning, A. (2022). Quantitative T<sub>1</sub>-relaxation corrected metabolite mapping of 12 metabolites in the human brain at 9.4 T. <em>NeuroImage</em>, 261, 119574. <a href="https://doi.org/10.1016/j.neuroimage.2022.119574" target="_blank">doi:10.1016/j.neuroimage.2022.119574</a></li>
 <li>Baboli, M., Wang, F., Dong, Z., et al. (2024). Absolute Metabolite Quantification in Individuals with Glioma and Healthy Individuals Using Whole-Brain Three-dimensional MR Spectroscopic and Echo-planar Time-resolved Imaging. <em>Radiology</em>, 311(3), e232401. <a href="https://doi.org/10.1148/radiol.232401" target="_blank">doi:10.1148/radiol.232401</a></li>

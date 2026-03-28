@@ -2,39 +2,40 @@
 
 > Proxy-rich is not the same as same-subject state closure
 >
-> このページは GitHub Wiki 用に生成した学習ページです。公開ポータルは [mind-upload.com](https://mind-upload.com) 側で管理しています。
+> This learning page is generated for GitHub Wiki. The public portal is managed on [mind-upload.com](https://mind-upload.com).
 
-- 更新日: 2026-03-26 / 位置づけ: Technical / natural science only
+- Updated: 2026-03-29 / Role: Technical / natural science only
 
-## このページの役割
-This page explains how to read current human proxy routes without collapsing them into one generic progress bar. The question is not only whether a route is impressive, but what it directly measures, on what unit and timescale, in which cohort / physiological regime, with what model burden, with what repeatability / transfer window, and what hidden-state families still remain unresolved.
+## Role Of This Page
+This page explains how to read current human proxy routes without collapsing them into one generic progress bar. The question is not only whether a route is impressive, but what exact quantity, target, or transport regime it constrains, on what unit and timescale, in which cohort / physiological regime, with what model burden, with what repeatability / transfer window, and what hidden-state families still remain unresolved.
 
-## 正確さの前提
+## Accuracy Notes
 The ceilings on this page are operational inferences drawn from primary literature. They are not the claims made by the original papers themselves.
 
-## 公開ページへ戻る
+## Back To Public Pages
 - [WBE 101](https://mind-upload.com/wbe_101.html)
 - [Verification](https://mind-upload.com/verification.html)
 - [FAQ](https://mind-upload.com/faq.html)
 
-## 関連 Wiki
+## Related Wiki Pages
 - [Wiki: Observability and claim ceiling by measurement stack](https://github.com/yasufumi-nakata/mind-upload/wiki/measurement-stack-and-claim-ceiling) - Places this page inside the broader modality-by-modality ceiling table.
 - [Wiki: Multimodal integration basics](https://github.com/yasufumi-nakata/mind-upload/wiki/multimodal-integration-basics) - Explains why simultaneous acquisition still needs a fusion audit.
 - [Wiki: State-Continuity Bridge](https://github.com/yasufumi-nakata/mind-upload/wiki/state-continuity-bridge) - Explains why same-subject or same-brain sequential workflows still need a bridge audit before same-state language is allowed.
 - [Wiki: Homeostatic plasticity and maintenance state](https://github.com/yasufumi-nakata/mind-upload/wiki/homeostatic-plasticity-and-maintenance-state) - Organizes the hidden-state families that current human routes still leave unresolved.
 - [Wiki: From observation to estimation](https://github.com/yasufumi-nakata/mind-upload/wiki/observation-to-estimation) - Explains why observability and identifiability are separate questions.
 
-## いま分かっていること
+## What Is Currently Known
 - Recent human-side advances reduce different uncertainty terms and are scientifically meaningful, but they are not one common measurement class.
-- SV2A PET, MRSI similarity graphs, dynamic DMRSI, myelin bilayer MRI, and CSF / glymphatic routes all require route-specific interpretation.
+- SV2A PET, 1H-MRSI similarity, 31P metabolite / pH balance, 31P MT exchange-flux, 31P NAD-content mapping, 31P functional NAD-dynamics routes, deuterium metabolite-mapping / absolute-quantification routes, deuterium kinetic-rate imaging, quantity-defined myelin MRI, BBB water-exchange MRI, tracer-specific BBB PET, target-defined astrocyte PET, and CSF / glymphatic routes all require route-specific interpretation.
 - Proxy class and operational maturity still do not tell you what the route safely calibrates, so calibrator role has to be stated separately.
+- A local rodent causal result plus a living-human proxy result still does not measure the same controller unless the bridge assumption is named explicitly.
 - Even when quantity type and model burden are logged, cross-row composition still requires age band, health/pathology regime, and transfer rationale.
-- Even when proxy class, maturity, and calibrator role are logged, composition still needs row-level repeatability, cross-centre transfer, and complete-case disclosure.
+- Even when proxy class, maturity, and calibrator role are logged, composition still needs route-local repeatability, method-family non-equivalence, cross-centre transfer, complete-case disclosure, and overlap / missingness disclosure.
 - Simultaneous multimodal acquisition can reveal both common and divergent structure across modalities.
 - Global or shared multimodal factors can still include autonomic or vascular physiology, not only the target neural variable.
 - A same-subject bridge can still fail to preserve state continuity when acquisition order, elapsed time, or deformation correction are left implicit.
 
-## まだ分かっていないこと
+## What Is Still Unknown
 - There is still no settled recipe for fusing current human proxy rows into same-subject, externally calibrated state identification.
 - It remains unresolved which latent-state families must be measured directly, which can be externally calibrated, and which can remain explicit abstentions for stronger WBE claims.
 - Current human routes do not yet provide comparable whole-brain in vivo readouts for transcription / chromatin state, post-transcriptional RNA-state, phospho-signaling nanodomains, branch-local proteostasis, current chloride set point, or branch-local mitochondrial positioning.
@@ -48,7 +49,12 @@ Recent human proxy advances are real, but they do not yet compose automatically 
 
 <strong>What this page fixes</strong>
 <p>
-The public pages already separate local human ultrastructure, SV2A PET, MRSI biochemical scaffolds, dynamic DMRSI, myelin bilayer MRI, and clearance routes. The remaining weakness was that readers could still treat those rows as if they were pieces of one nearly finished whole-brain state meter. The current primary literature does not support that shortcut. This page fixes the missing composition rule in one place.
+The public pages had already become stricter about human proxy families, but this composition page was still lagging behind the site's newer taxonomy. It still let readers compress <strong>31P metabolite / pH balance</strong>, <strong>31P MT exchange-flux</strong>, <strong>31P NAD-content mapping</strong>, and <strong>31P functional NAD-dynamics</strong> into one row, <strong>deuterium metabolite-mapping / absolute quantification</strong> into <strong>deuterium kinetic-rate imaging</strong> and then back into the same energetic row, <strong>myelin-water / MT-family / bilayer / qT1 remyelination-sensitive</strong> routes into one myelin meter, <strong>BBB water-exchange MRI</strong> into <strong>tracer-specific BBB PET transport</strong>, and <strong>MAO-B</strong> into <strong>I2BS</strong> astrocyte PET. The current primary literature does not support those shortcuts. This page now fixes the composition rule at the same granularity as the rest of the site.
+</p>
+
+<strong>Another shortcut this page now blocks</strong>
+<p>
+A local causal paper and a living-human proxy paper do not automatically add up to measured human controller state. On this site, <strong>causal relevance</strong> and <strong>living-human observability</strong> are different axes, so the bridge has to be disclosed rather than implied.
 </p>
 
 <strong>Scope</strong>
@@ -58,7 +64,17 @@ This page stays on the technology and natural-science side only. It does not dis
 
 <strong>Why robustness belongs inside the composition rule</strong>
 <p>
-The remaining weakness after the recent composition updates was operational. A bundle can now be typed correctly by <strong>proxy class</strong>, <strong>operational maturity</strong>, and <strong>calibrator role</strong>, yet still fail as evidence if one row is unstable, centre-bound, or only available in a narrow complete-case subset. The primary literature now makes that narrower reading necessary. <a href="https://doi.org/10.1177/0271678X17724947" target="_blank">Finnema et al. (2018)</a> showed that even a comparatively stable SV2A PET route still needs route-specific kinetic modeling and reached mean absolute test-retest reproducibility of <strong>3-9%</strong> for regional V<sub>T</sub>. <a href="https://doi.org/10.1371/journal.pone.0206583" target="_blank">Holiga et al. (2018)</a> showed that common task-fMRI and resting-fMRI measures range from <strong>poor to excellent</strong> in test-retest reliability. <a href="https://doi.org/10.1016/j.neuroimage.2021.117864" target="_blank">Wirsich et al. (2021)</a> showed that some simultaneous EEG-fMRI connectome relationships can reproduce across <strong>four centres</strong> spanning <strong>1.5T to 7T</strong>, so cross-centre robustness can be shown but must not be presumed. <a href="https://doi.org/10.1093/brain/awac335" target="_blank">Amiri et al. (2023)</a> then showed in acute DoC that only <strong>63 of 87</strong> patients had both EEG and fMRI and that direct same-sample bundle comparisons used a <strong>48-patient complete-feature subset</strong>, while <a href="https://doi.org/10.1093/brain/awaf412" target="_blank">Manasova et al. (2026)</a> validated multimodal models across centres with different acquisition parameters, reported gains with more modalities, and found higher <strong>inter-modality disagreement</strong> in minimally conscious or improving patients. Therefore, on this site, human-proxy composition now includes <strong>row-level repeatability</strong>, <strong>cross-centre transfer</strong>, and <strong>partial-availability slices</strong>.
+The remaining weakness after the recent composition updates was operational. A bundle can now be typed correctly by <strong>proxy class</strong>, <strong>operational maturity</strong>, and <strong>calibrator role</strong>, yet still fail as evidence if one row is unstable, method-family-specific, centre-bound, or only available in a narrow complete-case subset. The primary literature now makes that narrower reading necessary. <a href="https://doi.org/10.1177/0271678X17724947" target="_blank">Finnema et al. (2018)</a> showed that even a comparatively stable SV2A PET route still needs route-specific kinetic modeling and reached mean absolute test-retest reproducibility of <strong>3-9%</strong> for regional V<sub>T</sub>. <a href="https://doi.org/10.1093/pnasnexus/pgaf072" target="_blank">Li et al. (2025)</a> reported highly similar repeated dynamic DMRSI measurements only when the <strong>same brain</strong>, <strong>same setup</strong>, and <strong>same acquisition parameters</strong> were kept fixed, while <a href="https://doi.org/10.1186/s41747-024-00426-4" target="_blank">Bøgh et al. (2024)</a> showed that 3 T DMI can be repeatable with within-subject whole-brain CoVs around <strong>10%</strong> at the best time point, but still under a coarse and long-acquisition protocol. <a href="https://doi.org/10.1002/nbm.5256" target="_blank">Morgan et al. (2024)</a> then showed that even when the named quantity is the same, <strong>DP-ASL</strong> and <strong>ME-ASL</strong> give materially different BBB water-exchange estimates and inconsistent age dependence. <a href="https://doi.org/10.1093/brain/awac335" target="_blank">Amiri et al. (2023)</a> showed in acute DoC that only <strong>63 of 87</strong> patients had both EEG and fMRI and that direct same-sample bundle comparisons used a <strong>48-patient complete-feature subset</strong>, while <a href="https://doi.org/10.1093/brain/awaf412" target="_blank">Manasova et al. (2026)</a> validated multimodal models across centres with different acquisition parameters, reported gains with more modalities, and found higher <strong>inter-modality disagreement</strong> in minimally conscious or improving patients. Therefore, on this site, human-proxy composition now includes <strong>route-local repeatability</strong>, <strong>method-family non-equivalence</strong>, <strong>cross-centre transfer</strong>, and <strong>partial-availability slices</strong>.
+</p>
+
+<strong>Nominally similar quantities can still be method-non-equivalent</strong>
+<p>
+Another shortcut still had to be blocked. A shared quantity label does not guarantee that two routes are already interchangeable. <a href="https://doi.org/10.1002/nbm.5256" target="_blank">Morgan et al. (2024)</a> measured BBB water exchange in the <strong>same cohort</strong> with <strong>DP-ASL</strong> and <strong>ME-ASL</strong> and obtained significantly different Kw values with even a <strong>negative cross-participant correlation</strong>. <a href="https://doi.org/10.1186/s41747-024-00426-4" target="_blank">Bøgh et al. (2024)</a> showed that a clinical 3 T DMI protocol can be repeatable at its own operating point, but that same result does not erase the protocol dependence of field strength, coil, timing, spatial resolution, or processing. Therefore, on this site, a Human Proxy Composition Card must disclose <strong>method-family non-equivalence</strong> whenever nominally similar rows depend on different acquisition, fitting, input-function, or reconstruction routes. Otherwise, the bundle can still collapse because <strong>"same named quantity"</strong> is being mistaken for <strong>"same validated row."</strong>
+</p>
+
+<strong>Availability geometry is part of the evidence</strong>
+<p>
+One more shortcut still had to be blocked. A paper can look richly multimodal while different rows were actually measured in very different subsets. <a href="https://doi.org/10.1093/brain/awac335" target="_blank">Amiri et al. (2023)</a> already showed that a direct EEG+fMRI comparison in acute DoC shrank to <strong>48 complete-feature patients</strong> out of <strong>87</strong> enrolled. <a href="https://doi.org/10.1093/brain/awaf412" target="_blank">Manasova et al. (2026)</a> then made the geometry even clearer in a larger multicentre study: in the main French dataset, <strong>EEG-LG</strong> was available in <strong>290</strong> patients, <strong>dMRI</strong> in <strong>151</strong>, <strong>aMRI</strong> in <strong>101</strong>, <strong>FDG-PET</strong> in <strong>53</strong>, and <strong>fMRI-RS</strong> in only <strong>44</strong>, while pairwise disagreement rose in <strong>MCS</strong> and <strong>improved</strong> patients. Therefore, on this site, a bundle must disclose not only the complete-case count but also the <strong>row-overlap geometry</strong> and whether missingness itself tracks site, severity, tolerance, or protocol. Otherwise, the apparent bundle gain can still be driven by a changing patient subset rather than by cleaner same-subject state constraint.
 </p>
 
 <h2>Three promotion gates before row diversity counts</h2>
@@ -76,7 +92,7 @@ The composition rule on this page can now be read as <strong>three gates</strong
 <tbody>
 <tr>
 <td><strong>Gate 1: Robustness</strong></td>
-<td>Show row-level repeatability at the actual operating point, distinguish <strong>within-setup repeatability</strong> from <strong>cross-centre / cross-protocol transfer</strong>, and disclose the actual complete-case slice. <a href="https://doi.org/10.1093/pnasnexus/pgaf072" target="_blank">Li et al. (2025)</a> reported highly similar repeated dynamic DMRSI measurements when the <strong>procedure, setup, and acquisition parameters remained identical</strong>, which is useful route-local repeatability but not yet field transfer. <a href="https://doi.org/10.1177/0271678X17724947" target="_blank">Finnema et al. (2018)</a>, <a href="https://doi.org/10.1016/j.neuroimage.2021.117864" target="_blank">Wirsich et al. (2021)</a>, and <a href="https://doi.org/10.1093/brain/awaf412" target="_blank">Manasova et al. (2026)</a> show why those layers must stay separate.</td>
+<td>Show row-level repeatability at the actual operating point, distinguish <strong>within-setup repeatability</strong> from <strong>cross-centre / cross-protocol transfer</strong>, disclose <strong>method-family non-equivalence</strong> when nominally similar rows use different acquisition or fitting routes, and disclose the actual complete-case slice plus row-overlap geometry. <a href="https://doi.org/10.1093/pnasnexus/pgaf072" target="_blank">Li et al. (2025)</a>, <a href="https://doi.org/10.1186/s41747-024-00426-4" target="_blank">Bøgh et al. (2024)</a>, <a href="https://doi.org/10.1002/nbm.5256" target="_blank">Morgan et al. (2024)</a>, and <a href="https://doi.org/10.1093/brain/awaf412" target="_blank">Manasova et al. (2026)</a> show why those layers must stay separate.</td>
 <td>The bundle stays as <strong>setup-bound</strong>, <strong>centre-bound</strong>, or <strong>complete-case-bound</strong> evidence rather than portable human observability.</td>
 </tr>
 <tr>
@@ -131,37 +147,72 @@ One remaining shortcut is to treat any reproducibility statement as if it solved
 <td><strong>Macro biochemical similarity scaffold</strong>, not tractography, flux imaging, or controller-level state readout.</td>
 </tr>
 <tr>
-<td><strong>Dynamic DMRSI</strong><br><a href="https://doi.org/10.1093/pnasnexus/pgaf072" target="_blank">Li et al. (2025)</a></td>
-<td>Dynamic deuterated glucose and downstream metabolite signals with kinetic-model-derived rate maps.</td>
-<td>0.7 cc nominal voxels, 2.5 min/image, whole-brain 7 T acquisition; five healthy participants.</td>
-<td>7 T hardware, dual-frequency RF coils, blood input functions, kinetic model, oral tracer timing.</td>
-<td><strong>Specialized macro metabolic-rate imaging</strong>, not branch-local mitochondrial or ATP-reserve ground truth.</td>
+<td><strong>Human <sup>31</sup>P-MRS energetic-balance route</strong><br><a href="https://doi.org/10.1002/nbm.3384" target="_blank">Ren et al. (2015)</a></td>
+<td>ATP synthesis, phosphorus metabolite concentrations, and intra-/extracellular pH balance from <sup>31</sup>P spectra.</td>
+<td>Resting-brain spectroscopy in 12 healthy participants; scan-window biochemical balance rather than dynamic local kinetics.</td>
+<td><sup>31</sup>P hardware, spectral quantification, and exchange-model assumptions such as EBIT versus saturation-transfer framing.</td>
+<td><strong>Macro energetic-balance proxy</strong>, not branch-local mitochondrial positioning or synapse-specific ATP reserve.</td>
 </tr>
 <tr>
-<td><strong>Myelin bilayer MRI</strong><br><a href="https://doi.org/10.1002/mrm.29998" target="_blank">Baadsvik et al. (2024)</a></td>
-<td>Ultrashort-T<sub>2</sub>-based quantitative maps of the myelin lipid-protein bilayer in vivo.</td>
-<td>1.4 mm maps at 3 T in two healthy volunteers.</td>
-<td>High-performance RF and gradient hardware, HYFI sequence, three-component signal model, SNR constraints.</td>
-<td><strong>Specialized macro myelin proxy</strong>, not per-axon timing or node-level control.</td>
+<td><strong>Deuterium metabolite-mapping / absolute-quantification route</strong><br><a href="https://doi.org/10.1002/mrm.70308" target="_blank">Karkouri et al. (2026)</a></td>
+<td>Deuterated HDO / Glc / Glx / Lac metabolite distributions under an explicit absolute-quantification pipeline.</td>
+<td>12 healthy volunteers and 5 glioblastoma patients in a specialized 7 T workflow.</td>
+<td>7 T hardware, dedicated deuterium / proton coils, oral tracer timing, B<sub>1</sub>-calibrated absolute quantification, and spectral fitting.</td>
+<td><strong>Specialized macro deuterium metabolite-mapping / absolute-quantification route</strong>, not kinetic-rate imaging, branch-local mitochondrial positioning, or ATP nano-organization ground truth.</td>
+</tr>
+<tr>
+<td><strong>Deuterium kinetic-rate imaging</strong><br><a href="https://doi.org/10.1093/pnasnexus/pgaf072" target="_blank">Li et al. (2025)</a></td>
+<td>Glucose-transport and metabolic-rate maps under an explicit kinetic model.</td>
+<td>0.7 cc nominal voxels and 2.5 min/image whole-brain 7 T acquisition in five healthy participants.</td>
+<td>7 T hardware, dedicated deuterium / proton coils, oral tracer timing, blood-input function, and kinetic model choice.</td>
+<td><strong>Specialized model-conditioned deuterium kinetic-rate route</strong>, not branch-local mitochondrial or ATP nano-organization ground truth.</td>
+</tr>
+<tr>
+<td><strong>Quantity-defined myelin MRI family</strong><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5342928/" target="_blank">Arshad et al. (2017)</a>; <a href="https://doi.org/10.1038/s41598-018-28852-6" target="_blank">Hagiwara et al. (2018)</a>; <a href="https://doi.org/10.1002/mrm.29998" target="_blank">Baadsvik et al. (2024)</a>; <a href="https://doi.org/10.1111/bpa.70010" target="_blank">Galbusera et al. (2025)</a></td>
+<td>Depending on route, myelin-water fraction, MT-family macromolecular contrast, bilayer-sensitive mapping, or qT1 remyelination-sensitive contrast.</td>
+<td>Cross-metric healthy-adult comparisons, 1.4 mm bilayer maps in two healthy volunteers, and postmortem MS-cortex remyelination imaging in six whole brains.</td>
+<td>Signal-component separation, calibration route, hardware burden, pathology regime, and route-specific validity ceiling.</td>
+<td><strong>Bounded, quantity-defined macro myelin family</strong>, not per-axon timing support, node geometry, or one interchangeable myelin meter.</td>
+</tr>
+<tr>
+<td><strong>Human BBB water-exchange MRI</strong><br><a href="https://doi.org/10.1016/j.neurobiolaging.2024.12.012" target="_blank">Padrela et al. (2025)</a>; <a href="https://doi.org/10.1002/nbm.5256" target="_blank">Morgan et al. (2024)</a></td>
+<td>Tex or Kw estimates for blood-to-tissue water exchange across the BBB from ASL-based MRI.</td>
+<td>194 healthy adults after QC in a lifespan cohort and 30 participants in a same-cohort DP-ASL versus ME-ASL comparison.</td>
+<td>ASL sequence choice, fitting route, ATT / CBF coupling, and method-dependent quantification.</td>
+<td><strong>Macro BBB water-exchange proxy</strong>, not one generic permeability meter and not endothelial / pericyte controller ground truth.</td>
+</tr>
+<tr>
+<td><strong>Tracer-specific BBB PET transport</strong><br><a href="https://doi.org/10.1038/s41467-025-58356-7" target="_blank">Chung et al. (2025)</a></td>
+<td>Tracer-specific BBB permeability-surface-area product under a kinetic transport model.</td>
+<td>Total-body dynamic PET scan-window inference across three radiotracers and selected human cohorts.</td>
+<td>High-temporal-resolution PET, tracer-specific transport assumptions, arterial or image-derived input handling, and kinetic modeling.</td>
+<td><strong>Tracer-specific BBB transport proxy</strong>, not a generic BBB leakiness scalar and not direct molecular-controller readout.</td>
+</tr>
+<tr>
+<td><strong>Target-defined astrocyte PET routes</strong><br><a href="https://doi.org/10.2967/jnumed.121.263254" target="_blank">Villemagne et al. (2022)</a>; <a href="https://doi.org/10.2967/jnumed.121.263255" target="_blank">Villemagne et al. (2022)</a>; <a href="https://doi.org/10.2967/jnumed.118.208009" target="_blank">Tyacke et al. (2018)</a>; <a href="https://doi.org/10.1038/s41380-021-01429-y" target="_blank">Livingston et al. (2022)</a>; <a href="https://doi.org/10.1007/s00401-024-02712-2" target="_blank">Jaisa-Aad et al. (2024)</a></td>
+<td>Tracer binding for explicitly named astrocyte-related targets such as MAO-B or I<sub>2</sub>BS, with disease-regime dependence.</td>
+<td>77 volunteers across the AD continuum for <sup>18</sup>F-SMBT-1, 14 healthy male volunteers for first-in-human <sup>11</sup>C-BU99008 pharmacology, and 20-subject multimodal cognitive-impairment imaging.</td>
+<td>Tracer target, blockade / competition evidence, quantification route, disease regime, and cross-target non-equivalence.</td>
+<td><strong>Target-defined astrocyte-related proxy</strong>, not one generic astrocyte-state meter and not cell-specific controller identity.</td>
 </tr>
 <tr>
 <td><strong>CSF mobility MRI</strong><br><a href="https://doi.org/10.1038/s41593-025-02073-3" target="_blank">Hirschler et al. (2025)</a></td>
 <td>CSF mobility, explicitly distinguished from net flow or diffusion.</td>
 <td>0.45-mm isotropic 7 T MRI with whole-brain rest maps in 20 healthy younger individuals, plus driver analyses reported in 11 of 24 total healthy participants.</td>
-<td>CSF-specific sequence design, mobility-encoding tensor model, 7 T acquisition, region interpretation.</td>
+<td>CSF-specific sequence design, mobility-encoding tensor model, 7 T acquisition, and region interpretation.</td>
 <td><strong>Macro support-state / mobility proxy</strong>, not direct clearance flux or local immune-controller identification.</td>
 </tr>
 <tr>
 <td><strong>Sleep-linked glymphatic efflux to plasma</strong><br><a href="https://doi.org/10.1038/s41467-026-68374-8" target="_blank">Dagum et al. (2026)</a></td>
-<td>Overnight plasma biomarker changes interpreted through randomized crossover and a multicompartment brain-to-plasma model.</td>
+<td>Overnight plasma biomarker changes interpreted through a randomized crossover and a multicompartment brain-to-plasma model.</td>
 <td>Randomized crossover trial with 39 healthy older participants aged 49-66 years; overnight sleep versus sleep deprivation.</td>
-<td>Investigational device, plasma biomarker assays, multicompartment model, overnight physiology assumptions.</td>
+<td>Investigational device, plasma biomarker assays, multicompartment model, and overnight physiology assumptions.</td>
 <td><strong>Model-based human biomarker-efflux route</strong>, not local synaptic-maintenance or segment-specific lymphatic ground truth.</td>
 </tr>
 </tbody>
 </table>
 
-<h2>Eight collapse errors to block</h2>
+<h2>Nine collapse errors to block</h2>
 <table>
 <thead>
 <tr>
@@ -172,34 +223,44 @@ One remaining shortcut is to treat any reproducibility statement as if it solved
 </thead>
 <tbody>
 <tr>
-<td><strong>Quantity-type collapse</strong><br><code>density + similarity + rate + mobility = same state variable</code></td>
-<td>Johansen measures regional SV2A density proxy, Lucchetti measures parcel-level metabolite-profile similarity, Li measures kinetic glucose-related rates, Hirschler measures CSF mobility, and Dagum models overnight biomarker efflux. Those are different inferential objects.</td>
-<td>Name the exact quantity: <strong>density</strong>, <strong>similarity</strong>, <strong>rate</strong>, <strong>mobility</strong>, or <strong>model-based efflux</strong>.</td>
+<td><strong>Quantity / target / transport collapse</strong><br><code>density + similarity + energetic balance + rate + water exchange + transport + target-defined binding + mobility + efflux = same state variable</code></td>
+<td>Johansen measures regional SV2A density proxy, Lucchetti measures parcel-level similarity, Ren measures energetic balance, Li and Karkouri measure deuterated metabolite / rate routes, Morgan and Padrela measure BBB water exchange, Chung measures tracer-specific BBB transport, Villemagne and Tyacke measure target-defined astrocyte PET, Hirschler measures CSF mobility, and Dagum models overnight biomarker efflux. Those are different inferential objects.</td>
+<td>Name the exact object: <strong>density</strong>, <strong>similarity</strong>, <strong>energetic balance</strong>, <strong>absolute metabolite map</strong>, <strong>kinetic rate</strong>, <strong>water exchange</strong>, <strong>tracer-specific transport</strong>, <strong>target-defined binding</strong>, <strong>mobility</strong>, or <strong>model-based efflux</strong>.</td>
 </tr>
 <tr>
 <td><strong>Spatial-unit collapse</strong><br><code>local fragment + regional atlas + parcel graph + macro voxel = same resolution ladder</code></td>
-<td>Shapson-Coe is a local surgical fragment, Johansen is regional atlas-level PET, Lucchetti is gray-matter parcel similarity, Li is 0.7 cc voxelwise kinetic imaging, and Baadsvik is 1.4 mm macro myelin mapping. These do not resolve the same biological unit.</td>
-<td>Name the biological unit actually constrained: <strong>fragment</strong>, <strong>region</strong>, <strong>parcel</strong>, <strong>macro voxel</strong>, or <strong>whole-brain support-state trend</strong>.</td>
+<td>Shapson-Coe is a local surgical fragment, Johansen is regional atlas-level PET, Lucchetti is gray-matter parcel similarity, Ren is large-volume biochemical spectroscopy, Li is 0.7 cc voxelwise kinetic imaging, Baadsvik is 1.4 mm macro myelin mapping, and Dagum is overnight plasma-level efflux inference. These do not resolve the same biological unit.</td>
+<td>Name the biological unit actually constrained: <strong>fragment</strong>, <strong>region</strong>, <strong>parcel</strong>, <strong>large spectroscopy voxel</strong>, <strong>macro voxel</strong>, or <strong>whole-body efflux trend</strong>.</td>
 </tr>
 <tr>
-<td><strong>Timescale collapse</strong><br><code>static atlas + scan average + minutes-long kinetics + overnight physiology = one current state</code></td>
-<td>Naganawa and Johansen operate over PET scan windows, Lucchetti is a static similarity scaffold, Li resolves minutes-long dynamics, and Dagum is an overnight sleep manipulation. They do not all answer <strong>what is true right now</strong> at the same timescale.</td>
-<td>Name the time window explicitly: <strong>structural snapshot</strong>, <strong>scan-window average</strong>, <strong>minutes-long kinetics</strong>, or <strong>overnight state transition</strong>.</td>
+<td><strong>Timescale collapse</strong><br><code>static scaffold + scan average + resting balance + minutes-long kinetics + overnight physiology = one current state</code></td>
+<td>Naganawa and Johansen operate over PET scan windows, Lucchetti is a static similarity scaffold, Ren is a resting energetic-balance route, Li resolves minutes-long deuterium dynamics, and Dagum is an overnight sleep manipulation. They do not all answer <strong>what is true right now</strong> at the same timescale.</td>
+<td>Name the time window explicitly: <strong>structural snapshot</strong>, <strong>scan-window average</strong>, <strong>resting biochemical balance</strong>, <strong>minutes-long kinetics</strong>, or <strong>overnight state transition</strong>.</td>
 </tr>
 <tr>
 <td><strong>Model-burden collapse</strong><br><code>multimodal means directly seen</code></td>
-<td>PET requires tracer and kinetic interpretation, MRSI requires reconstruction and QC, dynamic DMRSI requires kinetic modeling and blood inputs, CSF mobility MRI requires mobility-tensor interpretation, and Dagum requires a multicompartment model. Model burden changes what is justified.</td>
+<td>PET requires tracer and kinetic interpretation, <sup>31</sup>P-MRS requires spectral and exchange-model interpretation, deuterium imaging requires quantification and kinetic modeling, ASL-derived BBB metrics require fitting-route choices, CSF mobility MRI requires mobility-tensor interpretation, and Dagum requires a multicompartment model. Model burden changes what is justified.</td>
 <td>Disclose tracer, model family, correction route, input function, synchronization route, and abstention boundary.</td>
 </tr>
 <tr>
+<td><strong>Method-family collapse</strong><br><code>same quantity label = same validated row</code></td>
+<td><a href="https://doi.org/10.1002/nbm.5256" target="_blank">Morgan et al. (2024)</a> showed that <strong>DP-ASL</strong> and <strong>ME-ASL</strong> can return materially different BBB water-exchange estimates with inconsistent age dependence inside one cohort, while <a href="https://doi.org/10.1186/s41747-024-00426-4" target="_blank">Bøgh et al. (2024)</a> showed that a 3 T DMI repeatability result is an operating-point property of a stated protocol rather than a generic guarantee for all deuterium imaging routes. A quantity label alone therefore does not fix row equivalence.</td>
+<td>Name the exact acquisition family, fitting route, correction path, and whether cross-method agreement was actually shown rather than assumed.</td>
+</tr>
+<tr>
 <td><strong>Deployment-maturity collapse</strong><br><code>if a route exists, it is already field-ready</code></td>
-<td>Li used custom 7 T hardware in five participants; Baadsvik used two healthy volunteers with high-performance hardware; Hirschler used ultra-high-field MRI with a specialized sequence; Dagum used an investigational device. These are advances, but not routine whole-brain deployment.</td>
+<td>Li used custom 7 T hardware in five participants; Karkouri used 7 T with a dedicated <sup>2</sup>H/<sup>1</sup>H array; Baadsvik used two healthy volunteers with high-performance hardware; Hirschler used ultra-high-field MRI with a specialized sequence; Dagum used an investigational device. These are advances, but not routine whole-brain deployment.</td>
 <td>Name cohort size, hardware class, scan burden, device status, and whether the route is routine, specialized, or proof-of-principle.</td>
 </tr>
 <tr>
-<td><strong>Cohort-regime collapse</strong><br><code>adolescent cohort + healthy younger adults + healthy older adults + AD continuum = same human baseline</code></td>
-<td><a href="https://doi.org/10.1038/s41467-025-66124-w" target="_blank">Lucchetti et al. (2025)</a> derive their main metabolic-similarity route from adolescents aged 13-15 years, <a href="https://doi.org/10.1038/s41593-025-02073-3" target="_blank">Hirschler et al. (2025)</a> map CSF mobility in healthy younger adults and separately examine CAA, <a href="https://doi.org/10.1038/s41467-026-68374-8" target="_blank">Dagum et al. (2026)</a> test healthy older adults aged 49-66 years in a sleep-deprivation crossover, and <a href="https://doi.org/10.2967/jnumed.121.263255" target="_blank">Villemagne et al. (2022)</a> image reactive astrogliosis across the Alzheimer disease continuum. These rows are informative, but they do not share one developmental, aging, or pathology regime by default.</td>
+<td><strong>Cohort-regime collapse</strong><br><code>adolescent cohort + healthy younger adults + healthy older adults + pathology-specific remyelination + AD continuum = same human baseline</code></td>
+<td><a href="https://doi.org/10.1038/s41467-025-66124-w" target="_blank">Lucchetti et al. (2025)</a> derive their main metabolic-similarity route from adolescents aged 13-15 years, <a href="https://doi.org/10.1016/j.neurobiolaging.2024.12.012" target="_blank">Padrela et al. (2025)</a> establish BBB water-exchange reference ranges across adulthood, <a href="https://doi.org/10.1038/s41593-025-02073-3" target="_blank">Hirschler et al. (2025)</a> map CSF mobility in healthy younger adults and separately examine CAA, <a href="https://doi.org/10.1038/s41467-026-68374-8" target="_blank">Dagum et al. (2026)</a> test healthy older adults aged 49-66 years, <a href="https://doi.org/10.2967/jnumed.121.263255" target="_blank">Villemagne et al. (2022)</a> image reactive astrogliosis across the Alzheimer disease continuum, and <a href="https://doi.org/10.1111/bpa.70010" target="_blank">Galbusera et al. (2025)</a> study postmortem MS cortex. These rows are informative, but they do not share one developmental, aging, or pathology regime by default.</td>
 <td>Disclose age band, health/pathology regime, enrichment or exclusion criteria, and why transfer across cohorts is justified for the claimed latent variable.</td>
+</tr>
+<tr>
+<td><strong>Causal-bridge collapse</strong><br><code>local rodent controller causality + human proxy observability = measured human controller</code></td>
+<td><a href="https://doi.org/10.1038/s41586-024-08170-w" target="_blank">Williamson et al. (2025)</a>, <a href="https://doi.org/10.1038/s41586-025-09619-2" target="_blank">Dewa et al. (2025)</a>, and <a href="https://doi.org/10.1038/s41586-025-10068-0" target="_blank">Bukalo et al. (2026)</a> show local rodent astrocyte-causal control of recall, multiday stabilization, and fear-memory representations, whereas <a href="https://doi.org/10.2967/jnumed.121.263255" target="_blank">Villemagne et al. (2022)</a> and <a href="https://doi.org/10.2967/jnumed.118.208009" target="_blank">Tyacke et al. (2018)</a> constrain target-defined human astrocyte-related PET, <a href="https://doi.org/10.1038/s41593-025-02073-3" target="_blank">Hirschler et al. (2025)</a> constrains CSF mobility, and <a href="https://doi.org/10.1038/s41467-026-68374-8" target="_blank">Dagum et al. (2026)</a> constrains model-based overnight biomarker efflux. These do not share the same species, spatial unit, direct observable, or controller identity.</td>
+<td>Name the state family made causally relevant, the human direct observable, the species / unit gap, the bridge assumption, and the local controller that remains latent.</td>
 </tr>
 <tr>
 <td><strong>Common-driver collapse</strong><br><code>if rows move together, they must be the same latent variable</code></td>
@@ -208,7 +269,7 @@ One remaining shortcut is to treat any reproducibility statement as if it solved
 </tr>
 <tr>
 <td><strong>Increment-collapse</strong><br><code>more rows listed = more state closure</code></td>
-<td>Current primary papers advance different rows, but they do not by themselves show that a bundle outperforms the strongest row under matched subject, session, and condition. Diversity of rows is not yet evidence of incremental state closure.</td>
+<td>Current primary papers advance different rows, but they do not by themselves show that a bundle of similarity, energetic balance, rate imaging, myelin-family, BBB, astrocyte, and clearance routes outperforms the strongest row under matched subject, session, and condition. Diversity of rows is not yet evidence of incremental state closure.</td>
 <td>Report what the bundle adds beyond the strongest single row under the same reading rule, ideally with matched-condition or held-out evaluation, and say explicitly when the gain is only rhetorical.</td>
 </tr>
 </tbody>
@@ -219,9 +280,14 @@ One remaining shortcut is to treat any reproducibility statement as if it solved
 The safe reading of SV2A PET is narrower than “synapses were measured, therefore task-state was measured.” <a href="https://doi.org/10.2967/jnumed.120.249144" target="_blank">Naganawa et al. (2021)</a> showed that quantification depends on tracer kinetics, model choice, and scan window. <a href="https://doi.org/10.1523/JNEUROSCI.1750-23.2024" target="_blank">Johansen et al. (2024)</a> built a valuable atlas of regional synaptic density in 33 healthy participants. <a href="https://doi.org/10.1177/0271678X20946198" target="_blank">Smart et al. (2021)</a> then showed that visual stimulation increased tracer influx K<sub>1</sub> but left binding measures unchanged, while <a href="https://doi.org/10.1038/s41380-022-01465-2" target="_blank">Holmes et al. (2022)</a> found no detectable overall SV2A change 24 h after ketamine despite antidepressant response. <a href="https://doi.org/10.1162/imag_a_00190" target="_blank">Shatalina et al. (2024)</a> further found that in 25 healthy adults, SV2A density related to task-switching activation and switch cost, yet not to the N-back task in the same study. On this site, that means density-activity or density-intervention relationships remain <strong>task-, timescale-, and design-conditioned</strong>, not a universal license to read SV2A PET as moment-to-moment neural activity or rapid plasticity.
 </p>
 
-<strong>Metabolic similarity is not metabolic rate</strong>
+<strong>Spectroscopy is not one route</strong>
 <p>
-The phrase <strong>metabolic connectome</strong> is especially easy to overread. <a href="https://doi.org/10.1038/s41467-025-66124-w" target="_blank">Lucchetti et al. (2025)</a> define a within-subject parcel-similarity graph from five metabolites and show that it aligns only <strong>weakly</strong> with tractography-based structural connectivity. That is a biochemical-organization result, not kinetic flux imaging. By contrast, <a href="https://doi.org/10.1093/pnasnexus/pgaf072" target="_blank">Li et al. (2025)</a> used dynamic deuterium MRSI plus a kinetic model to estimate glucose transport and metabolic rates. On this site, static similarity and dynamic rate imaging therefore remain separate rows and do not inherit one another's claim ceiling.
+The phrase <strong>human spectroscopy</strong> is especially easy to overread. <a href="https://doi.org/10.1038/s41467-025-66124-w" target="_blank">Lucchetti et al. (2025)</a> define a within-subject parcel-similarity graph from five metabolites and show that it aligns only <strong>weakly</strong> with tractography-based structural connectivity. <a href="https://doi.org/10.1002/nbm.3384" target="_blank">Ren et al. (2015)</a> constrain <strong>ATP synthesis, phosphorus metabolites, and pH balance</strong> in resting human brain. <a href="https://doi.org/10.1002/mrm.70308" target="_blank">Karkouri et al. (2026)</a> constrain <strong>deuterated metabolite distributions</strong> under an absolute-quantification pipeline, while <a href="https://doi.org/10.1093/pnasnexus/pgaf072" target="_blank">Li et al. (2025)</a> constrain <strong>glucose-transport and kinetic-rate maps</strong> at 7 T under a blood-input model. On this site, similarity, energetic balance, deuterium metabolite mapping, and deuterium kinetic-rate imaging therefore remain separate rows and do not inherit one another's claim ceiling.
+</p>
+
+<strong>Myelin, BBB, and astrocyte are still family names, not single meters</strong>
+<p>
+Within-family compression still breaks composition. <a href="https://doi.org/10.1038/s41598-018-28852-6" target="_blank">Hagiwara et al. (2018)</a> showed that SyMRI and MT<sub>sat</sub> correlate strongly in white matter whereas T1w/T2w is weaker, <a href="https://doi.org/10.1002/mrm.29998" target="_blank">Baadsvik et al. (2024)</a> added a bilayer-sensitive route in two healthy volunteers, and <a href="https://doi.org/10.1111/bpa.70010" target="_blank">Galbusera et al. (2025)</a> showed that qT1, but not MWF or MTR, was sensitive to cortical remyelination in postmortem multiple-sclerosis cortex. <a href="https://doi.org/10.1002/nbm.5256" target="_blank">Morgan et al. (2024)</a> and <a href="https://doi.org/10.1016/j.neurobiolaging.2024.12.012" target="_blank">Padrela et al. (2025)</a> constrain BBB <strong>water exchange</strong>, whereas <a href="https://doi.org/10.1038/s41467-025-58356-7" target="_blank">Chung et al. (2025)</a> constrains <strong>tracer-specific transport-model permeability</strong>. <a href="https://doi.org/10.2967/jnumed.121.263254" target="_blank">Villemagne et al. (2022)</a> first constrained a <strong>MAO-B</strong> route with pharmacological blockade, and <a href="https://doi.org/10.2967/jnumed.121.263255" target="_blank">Villemagne et al. (2022)</a> plus <a href="https://doi.org/10.2967/jnumed.118.208009" target="_blank">Tyacke et al. (2018)</a> showed that MAO-B and <strong>I<sub>2</sub>BS</strong> remain different target classes. On this site, those rows therefore stay <strong>quantity-defined</strong>, <strong>transport-defined</strong>, or <strong>target-defined</strong>; they are not interchangeable family labels.
 </p>
 
 <strong>CSF mobility is not net clearance flux</strong>
@@ -267,11 +333,74 @@ Those three axes are defined <strong>per route</strong>. When several routes are
 <td>Kinetic metabolic rate, energetic reserve, axonal wiring, and local maintenance-controller identity.</td>
 </tr>
 <tr>
-<td><strong>Dynamic DMRSI</strong><br><a href="https://doi.org/10.1093/pnasnexus/pgaf072" target="_blank">Li et al. (2025)</a></td>
-<td><strong>Specialized macro metabolic-rate imaging</strong></td>
-<td>High-burden proof-of-principle route with custom 7 T hardware and blood-input modeling.</td>
-<td>Constrains macro glucose-transport and metabolic-rate maps under an explicit kinetic model.</td>
+<td><strong>Human <sup>31</sup>P-MRS metabolite-balance / pH route</strong><br><a href="https://doi.org/10.1002/nbm.3384" target="_blank">Ren et al. (2015)</a></td>
+<td><strong>Macro 31P metabolite-balance / pH proxy</strong></td>
+<td>Established resting-brain spectroscopy route, but still a coarse balance readout rather than dynamic local kinetics.</td>
+<td>Constrains ATP synthesis, phosphorus metabolite balance, and pH under a specific spectral / exchange-model route.</td>
+<td>Exchange-flux, NAD dynamics, glucose transport rates, branch-local mitochondrial positioning, ATP nano-organization, and cell-specific energetic reserve.</td>
+</tr>
+<tr>
+<td><strong>Human <sup>31</sup>P MT exchange-flux route</strong><br><a href="https://doi.org/10.1002/mrm.26560" target="_blank">Ren et al. (2017)</a></td>
+<td><strong>Model-conditioned macro 31P exchange-flux proxy</strong></td>
+<td>Specialized 7 T route with band-inversion / magnetization-transfer modeling rather than a routine resting-balance readout.</td>
+<td>Constrains PCr&rarr;&gamma;-ATP creatine-kinase exchange, Pi&rarr;&gamma;-ATP synthesis, and ATP intramolecular exchange under a 5-pool model.</td>
+<td>Cell-specific energetic reserve, branch-local mitochondrial positioning, task-evoked redox dynamics, and any claim that treats one flux estimate as a generic energetic scalar.</td>
+</tr>
+<tr>
+<td><strong>Human <sup>31</sup>P NAD-content mapping route</strong><br><a href="https://doi.org/10.3389/fnins.2024.1389111" target="_blank">Guo et al. (2024)</a></td>
+<td><strong>Macro 31P NAD-content map proxy</strong></td>
+<td>Specialized 7 T whole-brain route with low-concentration fitting, subspace denoising, and long acquisition burden.</td>
+<td>Constrains whole-brain intracellular NAD content under explicit spectral fitting.</td>
+<td>Task-evoked local NAD dynamics, whole-brain moment-to-moment redox control, branch-local mitochondrial residence, and task-general controller identity.</td>
+</tr>
+<tr>
+<td><strong>Human <sup>31</sup>P functional NAD-dynamics route</strong><br><a href="https://doi.org/10.1177/0271678X261415784" target="_blank">Kaiser et al. (2026)</a></td>
+<td><strong>Localized functional 31P NAD-dynamics proxy</strong></td>
+<td>Specialized 7 T task fMRS route with prior fMRI localization and one occipital voxel rather than a whole-brain map.</td>
+<td>Constrains bounded task-evoked NAD<sup>+</sup> dynamics under explicit spectral fitting and named task blocks.</td>
+<td>Whole-brain NAD-content mapping, task-general energetic-controller identity, branch-local mitochondrial residence, and whole-brain moment-to-moment redox control.</td>
+</tr>
+<tr>
+<td><strong>Deuterium metabolite-mapping / absolute-quantification route</strong><br><a href="https://doi.org/10.1002/mrm.70308" target="_blank">Karkouri et al. (2026)</a></td>
+<td><strong>Specialized macro deuterium metabolite-mapping / absolute-quantification route</strong></td>
+<td>High-burden 7 T route with dedicated hardware, calibrated quantification, and limited healthy / patient cohorts.</td>
+<td>Constrains deuterated metabolite distributions under explicit absolute quantification.</td>
+<td>Glucose-transport terms unless explicitly modeled, branch-local mitochondrial positioning, ATP nano-organization, and synapse-specific energetic reserve.</td>
+</tr>
+<tr>
+<td><strong>Deuterium kinetic-rate imaging</strong><br><a href="https://doi.org/10.1093/pnasnexus/pgaf072" target="_blank">Li et al. (2025)</a></td>
+<td><strong>Specialized model-conditioned deuterium kinetic-rate route</strong></td>
+<td>High-burden 7 T route with dedicated hardware, blood-input acquisition, and very small healthy cohorts.</td>
+<td>Constrains macro glucose-transport / metabolic-rate maps under explicit kinetic models.</td>
 <td>Branch-local mitochondrial positioning, ATP nano-organization, and synapse-specific energetic reserve.</td>
+</tr>
+<tr>
+<td><strong>Quantity-defined myelin MRI family</strong><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5342928/" target="_blank">Arshad et al. (2017)</a>; <a href="https://doi.org/10.1038/s41598-018-28852-6" target="_blank">Hagiwara et al. (2018)</a>; <a href="https://doi.org/10.1002/mrm.29998" target="_blank">Baadsvik et al. (2024)</a>; <a href="https://doi.org/10.1111/bpa.70010" target="_blank">Galbusera et al. (2025)</a></td>
+<td><strong>Bounded, quantity-defined macro myelin family</strong></td>
+<td>Mixed family: some routes are routine-ish comparisons, others are high-burden proof-of-principle or postmortem pathology-sensitive readouts.</td>
+<td>Constrains only the named quantity type such as myelin-water, MT-family contrast, bilayer-sensitive mapping, or qT1 remyelination-sensitive contrast.</td>
+<td>Per-axon timing support, nodal geometry, and any claim that treats all myelin-family routes as one interchangeable meter.</td>
+</tr>
+<tr>
+<td><strong>Human BBB water-exchange MRI</strong><br><a href="https://doi.org/10.1016/j.neurobiolaging.2024.12.012" target="_blank">Padrela et al. (2025)</a>; <a href="https://doi.org/10.1002/nbm.5256" target="_blank">Morgan et al. (2024)</a></td>
+<td><strong>Macro BBB water-exchange proxy</strong></td>
+<td>Human cohort route with growing lifespan coverage, but still method-dependent even inside ASL families.</td>
+<td>Constrains Tex / Kw-style water transport under a named ASL acquisition and fitting route.</td>
+<td>Tracer-specific transport, generic BBB leakiness language, and pericyte / endothelial controller identity.</td>
+</tr>
+<tr>
+<td><strong>Tracer-specific BBB PET transport</strong><br><a href="https://doi.org/10.1038/s41467-025-58356-7" target="_blank">Chung et al. (2025)</a></td>
+<td><strong>Tracer-specific BBB transport proxy</strong></td>
+<td>Advanced total-body PET route with high modeling burden and tracer-specific interpretability.</td>
+<td>Constrains permeability-surface-area product for explicitly named molecular radiotracers under a transport model.</td>
+<td>Generic BBB-permeability language, direct controller readout, and transport equivalence across tracers.</td>
+</tr>
+<tr>
+<td><strong>Target-defined astrocyte PET routes</strong><br><a href="https://doi.org/10.2967/jnumed.121.263255" target="_blank">Villemagne et al. (2022)</a>; <a href="https://doi.org/10.2967/jnumed.118.208009" target="_blank">Tyacke et al. (2018)</a>; <a href="https://doi.org/10.1038/s41380-021-01429-y" target="_blank">Livingston et al. (2022)</a>; <a href="https://doi.org/10.1007/s00401-024-02712-2" target="_blank">Jaisa-Aad et al. (2024)</a></td>
+<td><strong>Target-defined astrocyte-related proxy</strong></td>
+<td>Real human PET observability with explicit target binding, but still disease-regime- and quantification-dependent.</td>
+<td>Constrains the named target class, such as MAO-B or I<sub>2</sub>BS, under a bounded tracer and cohort regime.</td>
+<td>Generic astrocyte-state language, cross-target equivalence, and cell-specific astrocyte controller identity.</td>
 </tr>
 <tr>
 <td><strong>CSF mobility MRI</strong><br><a href="https://doi.org/10.1038/s41593-025-02073-3" target="_blank">Hirschler et al. (2025)</a></td>
@@ -292,7 +421,46 @@ Those three axes are defined <strong>per route</strong>. When several routes are
 
 <strong>Operational rule on this site</strong>
 <p>
-The safe ceiling of a proxy bundle is not set by the most impressive hardware description or by the number of rows listed. It is set by the <strong>narrowest well-supported calibrator role</strong> that survives matched-condition comparison, common-driver audit, and external calibration. Without that separation, <strong>proxy-rich</strong> is too easy to misread as <strong>broad hidden-state calibration</strong>.
+The safe ceiling of a proxy bundle is not set by the most impressive hardware description or by the number of rows listed. It is set by the <strong>narrowest well-supported calibrator role</strong> that survives matched-condition comparison, common-driver audit, and external calibration, after any <strong>family-internal quantity / target / transport split</strong> has also been made explicit. Without that separation, <strong>proxy-rich</strong> is too easy to misread as <strong>broad hidden-state calibration</strong>.
+</p>
+
+<h2>Causal relevance is not yet human controller measurement</h2>
+<p>
+One shortcut still remained even after quantity type, model burden, and calibrator role were separated. Readers could still place a strong local rodent causal paper beside a living-human proxy paper and let them sound additive, as if the responsible controller had now been measured in humans. The current primary literature does not support that jump.
+</p>
+<p>
+On the causal side, <a href="https://doi.org/10.1038/s41586-024-08170-w" target="_blank">Williamson et al. (2025)</a> showed that learning-associated hippocampal astrocyte ensembles regulate recall, <a href="https://doi.org/10.1038/s41586-025-09619-2" target="_blank">Dewa et al. (2025)</a> showed that emotional-memory-associated astrocytic ensembles contribute to multiday stabilization, and <a href="https://doi.org/10.1038/s41586-025-10068-0" target="_blank">Bukalo et al. (2026)</a> showed that basolateral-amygdala astrocyte Ca<sup>2+</sup> signaling supports fear-memory retrieval / extinction representations. On the human side, <a href="https://doi.org/10.2967/jnumed.118.208009" target="_blank">Tyacke et al. (2018)</a> established a first-in-human I<sub>2</sub>BS PET route with dose-dependent idazoxan blockade and no isocarboxazid block, <a href="https://doi.org/10.2967/jnumed.121.263255" target="_blank">Villemagne et al. (2022)</a> measured MAO-B-linked reactive-astrogliosis burden across the Alzheimer disease spectrum, <a href="https://doi.org/10.1038/s41593-025-02073-3" target="_blank">Hirschler et al. (2025)</a> measured region-specific CSF mobility, and <a href="https://doi.org/10.1038/s41467-026-68374-8" target="_blank">Dagum et al. (2026)</a> inferred overnight brain-to-plasma biomarker transport under a multicompartment model. Those human routes improve observability, but they do not directly reveal which astrocyte ensemble, clearance controller, or synapse-support mechanism generated the causal effect in the rodent studies.
+</p>
+<table>
+<thead>
+<tr>
+<th>Evidence layer</th>
+<th>What it directly supports</th>
+<th>What it still does not support</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Local rodent causal controller papers</strong></td>
+<td>Show that a named support-state family can matter causally for recall, stabilization, or fear-memory dynamics in a specific circuit and preparation.</td>
+<td>Do not by themselves provide living-human whole-brain observability or a target-defined human readout.</td>
+</tr>
+<tr>
+<td><strong>Human target-defined astrocyte / clearance proxies</strong></td>
+<td>Show that a bounded human route can observe target-defined binding, CSF mobility, or model-based biomarker efflux under a stated tracer / sequence / model.</td>
+<td>Do not by themselves identify the local controller, cell ensemble, or causal mechanism that mattered in the animal studies.</td>
+</tr>
+<tr>
+<td><strong>Combined narrative without an explicit bridge</strong></td>
+<td>Supports at most that the state family is <strong>causally important somewhere</strong> and <strong>partly observable somewhere else</strong>.</td>
+<td>Does not justify the sentence <strong>"the responsible controller is now measured in humans"</strong>.</td>
+</tr>
+</tbody>
+</table>
+
+<strong>Operational rule on this site</strong>
+<p>
+If a proxy bundle mixes local causal evidence with living-human proxy evidence, this site now asks for a <strong>causal-bridge statement</strong>: name <strong>(1) the state family made causally relevant</strong>, <strong>(2) the human direct observable</strong>, <strong>(3) the species / spatial-unit / timescale gap</strong>, <strong>(4) the bridge assumption that would connect them</strong>, and <strong>(5) the controller that still remains latent in humans</strong>. Without that bridge statement, the bundle stays at <strong>causally relevant somewhere + human proxy somewhere</strong>, not <strong>measured human controller state</strong>.
 </p>
 
 <h2>Same-session multimodal does not erase the composition problem</h2>
@@ -362,11 +530,11 @@ If the claim depends on treating a sequential bridge as one latent-state sample,
 </tr>
 <tr>
 <td><strong>Proxy class of each row</strong></td>
-<td>Prevents structural scaffold, density proxy, similarity scaffold, kinetic rate imaging, mobility proxy, and model-based efflux from being treated as the same kind of evidence.</td>
+<td>Prevents structural scaffold, density proxy, similarity scaffold, energetic-balance route, kinetic-rate imaging, quantity-defined myelin family, BBB water-exchange route, tracer-specific BBB transport route, target-defined astrocyte PET, mobility proxy, and model-based efflux from being treated as the same kind of evidence.</td>
 </tr>
 <tr>
 <td><strong>Direct observable of each stack</strong></td>
-<td>Prevents density, similarity, rate, mobility, and efflux from being treated as synonyms.</td>
+<td>Prevents density, similarity, energetic balance, absolute metabolite map, kinetic rate, water exchange, tracer-specific transport, target-defined binding, mobility, and efflux from being treated as synonyms.</td>
 </tr>
 <tr>
 <td><strong>Same-subject / same-session / same-perturbation relation</strong></td>
@@ -394,7 +562,11 @@ If the claim depends on treating a sequential bridge as one latent-state sample,
 </tr>
 <tr>
 <td><strong>Calibrator role</strong></td>
-<td>Stops a real human route from being overread as if it calibrated every hidden-state family, rather than one bounded family such as regional density, parcel similarity, macro energetic rate, or support-state mobility.</td>
+<td>Stops a real human route from being overread as if it calibrated every hidden-state family, rather than one bounded family such as regional density, parcel similarity, macro energetic balance, deuterium rate, quantity-defined myelin, tracer-specific transport, target-defined astrocyte burden, or support-state mobility.</td>
+</tr>
+<tr>
+<td><strong>Causal-bridge statement when local animal causality and human proxy evidence are mixed</strong></td>
+<td>Stops “causally important somewhere + human proxy somewhere” from being rewritten as measured human controller state without naming the bridge assumption and residual latent controller.</td>
 </tr>
 <tr>
 <td><strong>External calibration or perturbation route</strong></td>
@@ -417,7 +589,7 @@ If the claim depends on treating a sequential bridge as one latent-state sample,
 
 <strong>Operational rule on this site</strong>
 <p>
-If these disclosures are missing, a proxy bundle remains at <strong>proxy-rich but ceiling-limited human evidence</strong>. It is not promoted to <strong>same-subject cross-stack state identification</strong>, <strong>unique internal-state recovery</strong>, or <strong>state-complete readout</strong>. In particular, row diversity without explicit <strong>proxy class</strong>, <strong>operational maturity</strong>, <strong>calibrator role</strong>, <strong>row-level repeatability</strong>, <strong>cross-centre transfer</strong>, <strong>partial-availability disclosure</strong>, <strong>common-driver audit</strong>, and a clear <strong>increment over the strongest single row</strong> is not treated as real state closure. The public-facing implementation of that rule is the <a href="https://mind-upload.com/verification.html#human-proxy-composition-card">Verification: Human Proxy Composition Card</a>.
+If these disclosures are missing, a proxy bundle remains at <strong>proxy-rich but ceiling-limited human evidence</strong>. It is not promoted to <strong>same-subject cross-stack state identification</strong>, <strong>unique internal-state recovery</strong>, or <strong>state-complete readout</strong>. In particular, row diversity without explicit <strong>proxy class</strong>, <strong>operational maturity</strong>, <strong>calibrator role</strong>, <strong>causal-bridge statement when mixed-species causal evidence is used</strong>, <strong>row-level repeatability</strong>, <strong>cross-centre transfer</strong>, <strong>partial-availability disclosure</strong>, <strong>common-driver audit</strong>, and a clear <strong>increment over the strongest single row</strong> is not treated as real state closure. The public-facing implementation of that rule is the <a href="https://mind-upload.com/verification.html#human-proxy-composition-card">Verification: Human Proxy Composition Card</a>.
 </p>
 
 <h2>References (main)</h2>
@@ -431,15 +603,35 @@ If these disclosures are missing, a proxy bundle remains at <strong>proxy-rich b
 <li>Holmes, S. E., Scheinost, D., Finnema, S. J., et al. (2022). Imaging the effect of ketamine on synaptic density (SV2A) in the living brain. <a href="https://doi.org/10.1038/s41380-022-01465-2" target="_blank">doi:10.1038/s41380-022-01465-2</a></li>
 <li>Shatalina, E., Onwordi, E. C., Whitehurst, T., et al. (2024). The relationship between SV2A levels, neural activity, and cognitive function in healthy humans: A [<sup>11</sup>C]UCB-J PET and fMRI study. <a href="https://doi.org/10.1162/imag_a_00190" target="_blank">doi:10.1162/imag_a_00190</a></li>
 <li>Lucchetti, F., Céléreau, E., Steullet, P., et al. (2025). Constructing the human brain metabolic connectome with MR spectroscopic imaging reveals cerebral biochemical organization. <a href="https://doi.org/10.1038/s41467-025-66124-w" target="_blank">doi:10.1038/s41467-025-66124-w</a></li>
+<li>Ren, J., Sherry, A. D., &amp; Malloy, C. R. (2015). <sup>31</sup>P-MRS of healthy human brain: ATP synthesis, metabolite concentrations, pH, and T1 relaxation times. <a href="https://doi.org/10.1002/nbm.3384" target="_blank">doi:10.1002/nbm.3384</a></li>
+<li>Ren, J., Sherry, A. D., &amp; Malloy, C. R. (2017). Efficient <sup>31</sup>P band inversion transfer approach for measuring creatine kinase activity, ATP synthesis, and molecular dynamics in the human brain at 7 T. <a href="https://doi.org/10.1002/mrm.26560" target="_blank">doi:10.1002/mrm.26560</a></li>
+<li>Guo, R., Yang, S., Wiesner, H. M., et al. (2024). Mapping intracellular NAD content in entire human brain using phosphorus-31 MR spectroscopic imaging at 7 Tesla. <a href="https://doi.org/10.3389/fnins.2024.1389111" target="_blank">doi:10.3389/fnins.2024.1389111</a></li>
+<li>Kaiser, A., Vind, F. A., Duarte, J. M. N., et al. (2026). Ultra-high field <sup>31</sup>P functional magnetic resonance spectroscopy reveals NAD<sup>+</sup> dynamics in brain energy metabolism during visual stimulation. <a href="https://doi.org/10.1177/0271678X261415784" target="_blank">doi:10.1177/0271678X261415784</a></li>
 <li>Li, X., Zhu, X.-H., Li, Y., et al. (2025). Quantitative mapping of key glucose metabolic rates in the human brain using dynamic deuterium magnetic resonance spectroscopic imaging. <a href="https://doi.org/10.1093/pnasnexus/pgaf072" target="_blank">doi:10.1093/pnasnexus/pgaf072</a></li>
+<li>Karkouri, J., Novoselova, M., Rodgers, C. T., et al. (2026). Absolute Quantification of Brain Deuterium Metabolic Imaging in Healthy Volunteers and Glioblastoma Patients at 7T. <a href="https://doi.org/10.1002/mrm.70308" target="_blank">doi:10.1002/mrm.70308</a></li>
+<li>Arshad, M., Stanley, J. A., &amp; Raz, N. (2017). Test-retest reliability and concurrent validity of in vivo myelin content indices: Myelin water fraction and calibrated T1w/T2w image ratio. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5342928/" target="_blank">PMCID:PMC5342928</a></li>
+<li>Hagiwara, A., Hori, M., Kamagata, K., et al. (2018). Myelin Measurement: Comparison Between Simultaneous Tissue Relaxometry, Magnetization Transfer Saturation Index, and T1w/T2w Ratio Methods. <a href="https://doi.org/10.1038/s41598-018-28852-6" target="_blank">doi:10.1038/s41598-018-28852-6</a></li>
 <li>Baadsvik, E. L., Weiger, M., Froidevaux, R., et al. (2024). Myelin bilayer mapping in the human brain in vivo. <a href="https://doi.org/10.1002/mrm.29998" target="_blank">doi:10.1002/mrm.29998</a></li>
+<li>Galbusera, R., Weigel, M., Bahn, E., et al. (2025). Quantitative T1 is sensitive to cortical remyelination in multiple sclerosis: A postmortem MRI study. <a href="https://doi.org/10.1111/bpa.70010" target="_blank">doi:10.1111/bpa.70010</a></li>
+<li>Morgan, C. A., Thomas, D. L., Shao, X., et al. (2024). Measurement of blood-brain barrier water exchange rate using diffusion-prepared and multi-echo arterial spin labelling: Comparison of quantitative values and age dependence. <a href="https://doi.org/10.1002/nbm.5256" target="_blank">doi:10.1002/nbm.5256</a></li>
+<li>Padrela, B. E., Slivka, M., Sneve, M. H., et al. (2025). Blood-brain barrier water permeability across the adult lifespan: A multi-echo ASL study. <a href="https://doi.org/10.1016/j.neurobiolaging.2024.12.012" target="_blank">doi:10.1016/j.neurobiolaging.2024.12.012</a></li>
+<li>Chung, K. J., Abdelhafez, Y. G., Spencer, B. A., et al. (2025). Quantitative PET imaging and modeling of molecular blood-brain barrier permeability. <a href="https://doi.org/10.1038/s41467-025-58356-7" target="_blank">doi:10.1038/s41467-025-58356-7</a></li>
+<li>Villemagne, V. L., Harada, R., Dore, V., et al. (2022). First-in-Humans Evaluation of <sup>18</sup>F-SMBT-1, a Novel <sup>18</sup>F-Labeled Monoamine Oxidase-B PET Tracer for Imaging Reactive Astrogliosis. <a href="https://doi.org/10.2967/jnumed.121.263254" target="_blank">doi:10.2967/jnumed.121.263254</a></li>
+<li>Villemagne, V. L., Harada, R., Dore, V., et al. (2022). Assessing reactive astrogliosis with <sup>18</sup>F-SMBT-1 across the Alzheimer disease spectrum. <a href="https://doi.org/10.2967/jnumed.121.263255" target="_blank">doi:10.2967/jnumed.121.263255</a></li>
+<li>Tyacke, R. J., Myers, J. F. M., Venkataraman, A., et al. (2018). Evaluation of <sup>11</sup>C-BU99008, a PET ligand for the imidazoline<sub>2</sub> binding site in human brain. <a href="https://doi.org/10.2967/jnumed.118.208009" target="_blank">doi:10.2967/jnumed.118.208009</a></li>
+<li>Livingston, N. R., Calsolaro, V., Hinz, R., et al. (2022). Relationship between astrocyte reactivity, using novel <sup>11</sup>C-BU99008 PET, and glucose metabolism, grey matter volume and amyloid load in cognitively impaired individuals. <a href="https://doi.org/10.1038/s41380-021-01429-y" target="_blank">doi:10.1038/s41380-021-01429-y</a></li>
+<li>Jaisa-Aad, M., Muñoz-Castro, C., Healey, M. A., Hyman, B. T., &amp; Serrano-Pozo, A. (2024). Characterization of monoamine oxidase-B (MAO-B) as a biomarker of reactive astrogliosis in Alzheimer’s disease and related dementias. <a href="https://doi.org/10.1007/s00401-024-02712-2" target="_blank">doi:10.1007/s00401-024-02712-2</a></li>
 <li>Hirschler, L., Runderkamp, B. A., Decker, A., et al. (2025). Region-specific drivers of CSF mobility measured with MRI in humans. <a href="https://doi.org/10.1038/s41593-025-02073-3" target="_blank">doi:10.1038/s41593-025-02073-3</a></li>
 <li>Dagum, P., Elbert, D. L., Giovangrandi, L., et al. (2026). The glymphatic system clears amyloid beta and tau from brain to plasma in humans. <a href="https://doi.org/10.1038/s41467-026-68374-8" target="_blank">doi:10.1038/s41467-026-68374-8</a></li>
+<li>Williamson, M. R., Kwon, W., Woo, J., et al. (2025). Learning-associated astrocyte ensembles regulate memory recall. <a href="https://doi.org/10.1038/s41586-024-08170-w" target="_blank">doi:10.1038/s41586-024-08170-w</a></li>
+<li>Dewa, K., Kaseda, K., Kuwahara, A., et al. (2025). The astrocytic ensemble acts as a multiday trace to stabilize memory. <a href="https://doi.org/10.1038/s41586-025-09619-2" target="_blank">doi:10.1038/s41586-025-09619-2</a></li>
+<li>Bukalo, O., et al. (2026). Astrocytes enable amygdala neural representations supporting memory. <a href="https://doi.org/10.1038/s41586-025-10068-0" target="_blank">doi:10.1038/s41586-025-10068-0</a></li>
 <li>Vafaii, H., Mandino, F., Desrosiers-Grégoire, G., et al. (2024). Multimodal measures of spontaneous brain activity reveal both common and divergent patterns of cortical functional organization. <a href="https://doi.org/10.1038/s41467-023-44363-z" target="_blank">doi:10.1038/s41467-023-44363-z</a></li>
 <li>Chen, J. E., Lewis, L. D., Coursey, S. E., et al. (2025). Simultaneous EEG-PET-MRI identifies temporally coupled and spatially structured brain dynamics across wakefulness and NREM sleep. <a href="https://doi.org/10.1038/s41467-025-64414-x" target="_blank">doi:10.1038/s41467-025-64414-x</a></li>
 <li>Bolt, T. S., et al. (2025). Autonomic physiological coupling of the global fMRI signal. <a href="https://doi.org/10.1038/s41593-025-01945-y" target="_blank">doi:10.1038/s41593-025-01945-y</a></li>
 <li>Epp, S. M., Castrillón, G., Yuan, B., et al. (2025). BOLD signal changes can oppose oxygen metabolism across the human cortex. <a href="https://doi.org/10.1038/s41593-025-02132-9" target="_blank">doi:10.1038/s41593-025-02132-9</a></li>
 <li>Finnema, S. J., Nabulsi, N. B., Mercier, J., et al. (2018). Kinetic evaluation and test-retest reproducibility of [<sup>11</sup>C]UCB-J, a novel radioligand for positron emission tomography imaging of synaptic vesicle glycoprotein 2A in humans. <a href="https://doi.org/10.1177/0271678X17724947" target="_blank">doi:10.1177/0271678X17724947</a></li>
+<li>Bøgh, N., Vaeggemose, M., Schulte, R. F., et al. (2024). Repeatability of deuterium metabolic imaging of healthy volunteers at 3 T. <a href="https://doi.org/10.1186/s41747-024-00426-4" target="_blank">doi:10.1186/s41747-024-00426-4</a></li>
 <li>Holiga, Š., Sambataro, F., Luzy, C., et al. (2018). Test-retest reliability of task-based and resting-state blood oxygen level dependence and cerebral blood flow measures. <a href="https://doi.org/10.1371/journal.pone.0206583" target="_blank">doi:10.1371/journal.pone.0206583</a></li>
 <li>Wirsich, J., Jorge, J., Iannotti, G. R., et al. (2021). The relationship between EEG and fMRI connectomes is reproducible across simultaneous EEG-fMRI studies from 1.5T to 7T. <a href="https://doi.org/10.1016/j.neuroimage.2021.117864" target="_blank">doi:10.1016/j.neuroimage.2021.117864</a></li>
 <li>Amiri, M., Fisher, P. M., Raimondo, F., et al. (2023). Multimodal prediction of residual consciousness in the intensive care unit: the CONNECT-ME study. <a href="https://doi.org/10.1093/brain/awac335" target="_blank">doi:10.1093/brain/awac335</a></li>
