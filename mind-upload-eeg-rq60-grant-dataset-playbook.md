@@ -49,6 +49,14 @@ A/B/C judgment uses the same criteria as `mind-upload-eeg-rq60-feasibility-and-f
 - The six current public rows below are now synchronized to `Dxx + DOI + dataset name + access class`, so the playbook no longer needs numeric search IDs for `U13-2/U13-5/U14-4/U0-2/U0-3/U14-2`.
 - `tech_roadmap.md` also contains `U2/U5/U6/U9`, but those roadmap families are not yet translated into this playbook's current `RQ60` practical layer.
 
+## Latest post-pull addendum (2026-03-31 17:06 JST)
+
+- A latest pull reread after `mind-upload@4731680627ff`, `EEG-DATA@3e7a53d9ca8`, and `auto-research-funds@ef2924014a65` still leaves this playbook's practical reading unchanged.
+- The newest `EEG-DATA` additions widen the support map rather than the current route: the NTU Dataverse adult-to-infant unidirectional neural-coupling raw/preprocessed releases are immediately downloadable and useful for future social-learning or paired-observer rows, while OpenNeuro `ds007146` still stays `uncertain_public` because the visible public object tree does not yet verify the claimed raw EEG / Ear-EEG coverage.
+- Recounting the `### Ux-y` headings in the RQ-by-RQ dossiers still returns `60`, so this run does not widen the queue by flattening the one-RQ-at-a-time route.
+- Browser-level live checks with a browser user agent still returned `200` for `issue.html`, `mind-upload-current-public-six-rq-brief.html`, and `u8-1-closed-loop-delay-tolerance-route.html`.
+- The practical funding bridge therefore still stays narrow: `Kura Fund`, `Nakatani Foundation graduate scholarship`, and `Kashinome Scholarship` remain the active bridge for the current six, `Secom General Research Grant` is already closed for the current cycle (`March 31, 2026 at 12:00 JST`) and stays only as a carried-forward watch record, and no new Todoist item was created in this session.
+
 ## Latest post-pull addendum (2026-03-31 16:05 JST)
 
 - A latest pull reread after `mind-upload@a11240d38415`, `EEG-DATA@f318ac8ce42d`, and `auto-research-funds@c95cc61fdfc9` still leaves this playbook's practical reading unchanged.

@@ -32,6 +32,14 @@ This page keeps the current public six-question batch readable at the level of `
 
 It does **not** announce solved claims. It only states what the current public route is narrow enough to support after a post-pull review of `mind-upload`, `EEG-DATA`, `auto-research-funds`, the live public page, the current official funding windows, and a read-only Todoist recheck.
 
+## What still stays fixed after the 17:06 JST post-pull reread on March 31, 2026
+
+- A latest pull recheck at `2026-03-31 17:06 JST` after `mind-upload@4731680627ff`, `EEG-DATA@3e7a53d9ca8`, and `auto-research-funds@ef2924014a65` still leaves the public batch and the solve-first order unchanged.
+- The newest `EEG-DATA` additions widen the support map rather than the current route: the NTU Dataverse adult-to-infant unidirectional neural-coupling raw/preprocessed releases are immediately downloadable and useful for future social-learning or paired-observer rows, while OpenNeuro `ds007146` adds a large auditory MEG/EEG/Ear-EEG record that still stays `uncertain_public` because the visible public object tree does not yet verify the claimed raw EEG / Ear-EEG coverage.
+- Recounting the `### Ux-y` headings in the RQ-by-RQ dossiers still returns `60`, so this run does not widen the queue by collapsing rows together.
+- Browser-level live checks with a browser user agent still returned `200` for `issue.html`, `mind-upload-current-public-six-rq-brief.html`, and `u8-1-closed-loop-delay-tolerance-route.html`.
+- The practical reading therefore still stays narrow: `Kura Fund`, `Nakatani Foundation graduate scholarship`, and `Kashinome Scholarship` remain the active bridge for the current six, `Secom General Research Grant` is already closed for the current cycle (`March 31, 2026 at 12:00 JST`) and stays only as a carried-forward watch record, and no new Todoist item was created in this session.
+
 ## What still stays fixed after the 16:05 JST post-pull reread on March 31, 2026
 
 - A latest pull recheck at `2026-03-31 16:05 JST` after `mind-upload@a11240d38415`, `EEG-DATA@f318ac8ce42d`, and `auto-research-funds@c95cc61fdfc9` still leaves the public batch and the solve-first order unchanged.
